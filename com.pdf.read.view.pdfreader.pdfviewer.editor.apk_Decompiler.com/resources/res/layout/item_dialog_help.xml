@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.grow.common.utilities.feedback.custom.CustomTextView android:textColor="@color/feedback_tittle" android:id="@+id/helpText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lib_feedback_delete_photos" android:paddingHorizontal="@dimen/_30sdp" android:paddingVertical="@dimen/_12sdp" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" style="@style/RegularBodyXXMedium"/>
+    <View android:id="@+id/helpView" android:background="@color/lib_feedback_settings_divider" android:layout_width="0dp" android:layout_height="1dp" android:layout_marginHorizontal="@dimen/_20sdp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/helpText"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

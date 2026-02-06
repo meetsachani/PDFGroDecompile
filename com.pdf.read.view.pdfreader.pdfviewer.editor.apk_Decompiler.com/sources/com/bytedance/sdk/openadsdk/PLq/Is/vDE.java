@@ -1,0 +1,36 @@
+package com.bytedance.sdk.openadsdk.PLq.Is;
+
+import androidx.annotation.NonNull;
+import com.bytedance.sdk.component.Is.EM;
+import com.bytedance.sdk.component.Is.rJU;
+import com.bytedance.sdk.component.Is.uQ;
+import com.bytedance.sdk.openadsdk.core.VH;
+import com.bytedance.sdk.openadsdk.core.vW;
+import java.lang.ref.WeakReference;
+import org.json.JSONObject;
+
+public class vDE extends EM<JSONObject, JSONObject> {
+    private final WeakReference<vW> Is;
+
+    public vDE(vW vWVar) {
+        this.Is = new WeakReference<>(vWVar);
+    }
+
+    public static void Is(uQ uQVar, final vW vWVar) {
+        uQVar.Is("interstitial_webview_close", (EM.vDE) new EM.vDE() {
+            public EM Is() {
+                return new vDE(vWVar);
+            }
+        });
+    }
+
+    public void Is(@NonNull JSONObject jSONObject, @NonNull rJU rju) throws Exception {
+        VH.vDE().Dv();
+        vW vWVar = this.Is.get();
+        if (vWVar == null) {
+            Eq();
+        } else {
+            vWVar.Da();
+        }
+    }
+}

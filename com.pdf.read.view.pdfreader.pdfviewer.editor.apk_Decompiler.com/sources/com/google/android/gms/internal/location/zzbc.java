@@ -1,0 +1,135 @@
+package com.google.android.gms.internal.location;
+
+import android.app.PendingIntent;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import android.os.Parcelable;
+import androidx.annotation.Nullable;
+import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
+import com.google.android.gms.common.internal.safeparcel.SafeParcelWriter;
+import com.google.android.gms.common.internal.safeparcel.SafeParcelable;
+import com.google.android.gms.location.zzaz;
+import com.google.android.gms.location.zzba;
+import com.google.android.gms.location.zzbd;
+
+@SafeParcelable.Class(creator = "LocationRequestUpdateDataCreator")
+@SafeParcelable.Reserved({1000})
+public final class zzbc extends AbstractSafeParcelable {
+    public static final Parcelable.Creator<zzbc> CREATOR = new zzbd();
+    @SafeParcelable.Field(defaultValueUnchecked = "LocationRequestUpdateData.OPERATION_ADD", id = 1)
+    final int zza;
+    @SafeParcelable.Field(defaultValueUnchecked = "null", id = 2)
+    @Nullable
+    final zzba zzb;
+    @SafeParcelable.Field(defaultValueUnchecked = "null", getter = "getLocationListenerBinder", id = 3, type = "android.os.IBinder")
+    @Nullable
+    final zzbd zzc;
+    @SafeParcelable.Field(defaultValueUnchecked = "null", id = 4)
+    @Nullable
+    final PendingIntent zzd;
+    @SafeParcelable.Field(defaultValueUnchecked = "null", getter = "getLocationCallbackBinder", id = 5, type = "android.os.IBinder")
+    @Nullable
+    final zzba zze;
+    @SafeParcelable.Field(defaultValueUnchecked = "null", getter = "getFusedLocationProviderCallbackBinder", id = 6, type = "android.os.IBinder")
+    @Nullable
+    final zzai zzf;
+
+    @SafeParcelable.Constructor
+    public zzbc(@SafeParcelable.Param(id = 1) int i, @SafeParcelable.Param(id = 2) @Nullable zzba zzba, @SafeParcelable.Param(id = 3) @Nullable IBinder iBinder, @SafeParcelable.Param(id = 4) @Nullable PendingIntent pendingIntent, @SafeParcelable.Param(id = 5) @Nullable IBinder iBinder2, @SafeParcelable.Param(id = 6) @Nullable IBinder iBinder3) {
+        this.zza = i;
+        this.zzb = zzba;
+        zzai zzai = null;
+        this.zzc = iBinder == null ? null : com.google.android.gms.location.zzbc.zzb(iBinder);
+        this.zzd = pendingIntent;
+        this.zze = iBinder2 == null ? null : zzaz.zzb(iBinder2);
+        if (iBinder3 != null) {
+            IInterface queryLocalInterface = iBinder3.queryLocalInterface("com.google.android.gms.location.internal.IFusedLocationProviderCallback");
+            zzai = queryLocalInterface instanceof zzai ? (zzai) queryLocalInterface : new zzag(iBinder3);
+        }
+        this.zzf = zzai;
+    }
+
+    /* JADX WARNING: type inference failed for: r6v0, types: [android.os.IBinder] */
+    /* JADX WARNING: type inference failed for: r3v0, types: [android.os.IBinder] */
+    /* JADX WARNING: Multi-variable type inference failed */
+    /* Code decompiled incorrectly, please refer to instructions dump. */
+    public static com.google.android.gms.internal.location.zzbc zza(com.google.android.gms.location.zzbd r8, @androidx.annotation.Nullable com.google.android.gms.internal.location.zzai r9) {
+        /*
+            com.google.android.gms.internal.location.zzbc r7 = new com.google.android.gms.internal.location.zzbc
+            if (r9 != 0) goto L_0x0005
+            r9 = 0
+        L_0x0005:
+            r6 = r9
+            r4 = 0
+            r5 = 0
+            r1 = 2
+            r2 = 0
+            r0 = r7
+            r3 = r8
+            r0.<init>(r1, r2, r3, r4, r5, r6)
+            return r7
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.internal.location.zzbc.zza(com.google.android.gms.location.zzbd, com.google.android.gms.internal.location.zzai):com.google.android.gms.internal.location.zzbc");
+    }
+
+    /* JADX WARNING: type inference failed for: r6v0, types: [android.os.IBinder] */
+    /* JADX WARNING: Multi-variable type inference failed */
+    /* Code decompiled incorrectly, please refer to instructions dump. */
+    public static com.google.android.gms.internal.location.zzbc zzb(com.google.android.gms.internal.location.zzba r8, android.app.PendingIntent r9, @androidx.annotation.Nullable com.google.android.gms.internal.location.zzai r10) {
+        /*
+            com.google.android.gms.internal.location.zzbc r7 = new com.google.android.gms.internal.location.zzbc
+            r3 = 0
+            r5 = 0
+            r1 = 1
+            r0 = r7
+            r2 = r8
+            r4 = r9
+            r6 = r10
+            r0.<init>(r1, r2, r3, r4, r5, r6)
+            return r7
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.internal.location.zzbc.zzb(com.google.android.gms.internal.location.zzba, android.app.PendingIntent, com.google.android.gms.internal.location.zzai):com.google.android.gms.internal.location.zzbc");
+    }
+
+    /* JADX WARNING: type inference failed for: r6v0, types: [android.os.IBinder] */
+    /* JADX WARNING: type inference failed for: r5v0, types: [android.os.IBinder] */
+    /* JADX WARNING: Multi-variable type inference failed */
+    /* Code decompiled incorrectly, please refer to instructions dump. */
+    public static com.google.android.gms.internal.location.zzbc zzc(com.google.android.gms.location.zzba r8, @androidx.annotation.Nullable com.google.android.gms.internal.location.zzai r9) {
+        /*
+            com.google.android.gms.internal.location.zzbc r7 = new com.google.android.gms.internal.location.zzbc
+            if (r9 != 0) goto L_0x0005
+            r9 = 0
+        L_0x0005:
+            r6 = r9
+            r3 = 0
+            r4 = 0
+            r1 = 2
+            r2 = 0
+            r0 = r7
+            r5 = r8
+            r0.<init>(r1, r2, r3, r4, r5, r6)
+            return r7
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.internal.location.zzbc.zzc(com.google.android.gms.location.zzba, com.google.android.gms.internal.location.zzai):com.google.android.gms.internal.location.zzbc");
+    }
+
+    public final void writeToParcel(Parcel parcel, int i) {
+        int beginObjectHeader = SafeParcelWriter.beginObjectHeader(parcel);
+        SafeParcelWriter.writeInt(parcel, 1, this.zza);
+        SafeParcelWriter.writeParcelable(parcel, 2, this.zzb, i, false);
+        zzbd zzbd = this.zzc;
+        IBinder iBinder = null;
+        SafeParcelWriter.writeIBinder(parcel, 3, zzbd == null ? null : zzbd.asBinder(), false);
+        SafeParcelWriter.writeParcelable(parcel, 4, this.zzd, i, false);
+        zzba zzba = this.zze;
+        SafeParcelWriter.writeIBinder(parcel, 5, zzba == null ? null : zzba.asBinder(), false);
+        zzai zzai = this.zzf;
+        if (zzai != null) {
+            iBinder = zzai.asBinder();
+        }
+        SafeParcelWriter.writeIBinder(parcel, 6, iBinder, false);
+        SafeParcelWriter.finishObjectHeader(parcel, beginObjectHeader);
+    }
+}

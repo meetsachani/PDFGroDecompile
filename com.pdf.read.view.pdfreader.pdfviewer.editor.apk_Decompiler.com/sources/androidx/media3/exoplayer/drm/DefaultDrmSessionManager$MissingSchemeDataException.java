@@ -1,0 +1,9 @@
+package androidx.media3.exoplayer.drm;
+
+import java.util.UUID;
+
+public final class DefaultDrmSessionManager$MissingSchemeDataException extends Exception {
+    private DefaultDrmSessionManager$MissingSchemeDataException(UUID uuid) {
+        super("Media does not support uuid: " + uuid);
+    }
+}

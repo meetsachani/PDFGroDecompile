@@ -1,0 +1,90 @@
+package com.pdf.read.view.pdfreader.pdfviewer.editor.base.paywall.activity;
+
+import kotlin.Unit;
+import kotlin.Wja3o2vx62;
+import kotlin.coroutines.intrinsics.CoroutineSingletons;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.HISPj7KHQ7;
+import oOOO0O0O.o0ooooO0.C7139DxDJysLV5r;
+import oOOO0O0O.oO0oO0Oo.C8241eyd3OXAZgV;
+import oOOO0O0O.oO0oOoO0.C8365OooOo0;
+import oOOO0O0O.oO0oOoO0.C8374OooOooO;
+import oOOO0O0O.oO0oOoO0.o00O0O;
+import oOOO0O0O.oO0oo00O.C8562OooO0oo;
+import oOOO0O0O.oOo00OoO.C9872eyd3OXAZgV;
+
+@C8241eyd3OXAZgV(c = "com.pdf.read.view.pdfreader.pdfviewer.editor.base.paywall.activity.PaywallActivity$onCreate$1$1", f = "PaywallActivity.kt", l = {104, 105}, m = "invokeSuspend")
+final class PaywallActivity$onCreate$1$1 extends SuspendLambda implements Function2<C8365OooOo0, C9872eyd3OXAZgV<? super Unit>, Object> {
+    int label;
+    final /* synthetic */ PaywallActivity this$0;
+
+    @C8241eyd3OXAZgV(c = "com.pdf.read.view.pdfreader.pdfviewer.editor.base.paywall.activity.PaywallActivity$onCreate$1$1$1", f = "PaywallActivity.kt", l = {}, m = "invokeSuspend")
+    /* renamed from: com.pdf.read.view.pdfreader.pdfviewer.editor.base.paywall.activity.PaywallActivity$onCreate$1$1$1  reason: invalid class name */
+    public static final class AnonymousClass1 extends SuspendLambda implements Function2<C8365OooOo0, C9872eyd3OXAZgV<? super Unit>, Object> {
+        int label;
+
+        public final C9872eyd3OXAZgV<Unit> create(Object obj, C9872eyd3OXAZgV<?> eyd3oxazgv) {
+            return new AnonymousClass1(paywallActivity, eyd3oxazgv);
+        }
+
+        public final Object invokeSuspend(Object obj) {
+            CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+            if (this.label == 0) {
+                Wja3o2vx62.Wja3o2vx62(obj);
+                PaywallActivity paywallActivity = paywallActivity;
+                int i = PaywallActivity.o0000OOO;
+                paywallActivity.OooOOOo(new C7139DxDJysLV5r(8));
+                paywallActivity.OooOOO(false);
+                return Unit.INSTANCE;
+            }
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+
+        public final Object invoke(C8365OooOo0 oooOo0, C9872eyd3OXAZgV<? super Unit> eyd3oxazgv) {
+            return ((AnonymousClass1) create(oooOo0, eyd3oxazgv)).invokeSuspend(Unit.INSTANCE);
+        }
+    }
+
+    /* JADX INFO: super call moved to the top of the method (can break code semantics) */
+    public PaywallActivity$onCreate$1$1(PaywallActivity paywallActivity, C9872eyd3OXAZgV<? super PaywallActivity$onCreate$1$1> eyd3oxazgv) {
+        super(2, eyd3oxazgv);
+        this.this$0 = paywallActivity;
+    }
+
+    public final C9872eyd3OXAZgV<Unit> create(Object obj, C9872eyd3OXAZgV<?> eyd3oxazgv) {
+        return new PaywallActivity$onCreate$1$1(this.this$0, eyd3oxazgv);
+    }
+
+    public final Object invokeSuspend(Object obj) {
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        int i = this.label;
+        if (i == 0) {
+            Wja3o2vx62.Wja3o2vx62(obj);
+            this.label = 1;
+            if (HISPj7KHQ7.DxDJysLV5r(500, this) == coroutineSingletons) {
+                return coroutineSingletons;
+            }
+        } else if (i == 1) {
+            Wja3o2vx62.Wja3o2vx62(obj);
+        } else if (i == 2) {
+            Wja3o2vx62.Wja3o2vx62(obj);
+            return Unit.INSTANCE;
+        } else {
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        int i2 = C8374OooOooO.HISPj7KHQ7;
+        o00O0O o00o0o = C8562OooO0oo.HISPj7KHQ7;
+        final PaywallActivity paywallActivity = this.this$0;
+        AnonymousClass1 r1 = new AnonymousClass1((C9872eyd3OXAZgV<? super AnonymousClass1>) null);
+        this.label = 2;
+        if (HISPj7KHQ7.OooO0Oo(o00o0o, r1, this) == coroutineSingletons) {
+            return coroutineSingletons;
+        }
+        return Unit.INSTANCE;
+    }
+
+    public final Object invoke(C8365OooOo0 oooOo0, C9872eyd3OXAZgV<? super Unit> eyd3oxazgv) {
+        return ((PaywallActivity$onCreate$1$1) create(oooOo0, eyd3oxazgv)).invokeSuspend(Unit.INSTANCE);
+    }
+}

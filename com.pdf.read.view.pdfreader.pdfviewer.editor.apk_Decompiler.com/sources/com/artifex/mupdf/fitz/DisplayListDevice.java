@@ -1,0 +1,9 @@
+package com.artifex.mupdf.fitz;
+
+public final class DisplayListDevice extends NativeDevice {
+    public DisplayListDevice(DisplayList displayList) {
+        super(newNative(displayList));
+    }
+
+    private static native long newNative(DisplayList displayList);
+}

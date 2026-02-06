@@ -1,0 +1,26 @@
+package com.google.android.gms.internal.ads;
+
+import com.google.android.gms.common.internal.Preconditions;
+import java.util.Map;
+
+public final class zzbkz implements zzbkf {
+    private final zzdvi zza;
+
+    public zzbkz(zzdvi zzdvi) {
+        Preconditions.checkNotNull(zzdvi, "The Inspector Manager must not be null");
+        this.zza = zzdvi;
+    }
+
+    public final void zza(Object obj, Map map) {
+        if (map != null && map.containsKey("extras")) {
+            long j = Long.MAX_VALUE;
+            if (map.containsKey("expires")) {
+                try {
+                    j = Long.parseLong((String) map.get("expires"));
+                } catch (NumberFormatException unused) {
+                }
+            }
+            this.zza.zzi((String) map.get("extras"), j);
+        }
+    }
+}

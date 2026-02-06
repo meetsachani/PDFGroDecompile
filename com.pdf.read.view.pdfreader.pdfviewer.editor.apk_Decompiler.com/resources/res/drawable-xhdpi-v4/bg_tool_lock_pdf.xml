@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:color="@color/ripple_color">
+    <item>
+        <selector>
+            <item android:state_pressed="false">
+                <shape android:shape="oval">
+                    <solid android:color="@color/bg_tool_lock_pdf"/>
+                    <size android:height="60dp" android:width="60dp"/>
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

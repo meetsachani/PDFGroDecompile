@@ -1,0 +1,153 @@
+[
+  {
+    "language": "English",
+    "nativeName": "English",
+    "code": "en",
+    "region": "us",
+    "supportedCountry": ["us", "in", "ph", "id", "pk", "br", "tr", "eg", "mx", "tz", "za", "sa", "my", "ng", "ae", "kw", "ke", "fr", "it"]
+  },
+  {
+    "language": "Arabic",
+    "nativeName": "العربية",
+    "code": "ar",
+    "region": "sa",
+    "supportedCountry": ["pk", "eg", "sa", "ae", "kw", "dz", "ma", "ye", "iq", "ly", "jo", "sd", "tn", "om", "qa"]
+  },
+  {
+    "language": "Filipino",
+    "nativeName": "Filipino",
+    "code": "fil",
+    "region": "ph",
+    "supportedCountry": ["ph"]
+  },
+  {
+    "language": "French",
+    "nativeName": "Français",
+    "code": "fr",
+    "region": "fr",
+    "supportedCountry": ["fr", "be", "ca", "ch", "mc", "lu", "cm", "ci", "sn", "tg", "ma", "ph", "br", "za", "ng"]
+  },
+  {
+    "language": "Gujarati",
+    "nativeName": "ગુજરાતી",
+    "code": "gu",
+    "region": "in",
+    "supportedCountry": ["in", "pk"]
+  },
+  {
+    "language": "Hindi",
+    "nativeName": "हिंदी",
+    "code": "hi",
+    "region": "in",
+    "supportedCountry": ["in", "pk"]
+  },
+  {
+    "language": "Indonesian",
+    "nativeName": "Indonesia",
+    "code": "in",
+    "region": "id",
+    "supportedCountry": ["id", "my", "sg", "br"]
+  },
+  {
+    "language": "Japanese",
+    "nativeName": "日本語",
+    "code": "ja",
+    "region": "jp",
+    "supportedCountry": ["jp"]
+  },
+  {
+    "language": "Korean",
+    "nativeName": "한국어",
+    "code": "ko",
+    "region": "kr",
+    "supportedCountry": ["kr"]
+  },
+  {
+    "language": "Malay",
+    "nativeName": "Melayu",
+    "code": "ms",
+    "region": "my",
+    "supportedCountry": ["my", "id", "ph", "sg"]
+  },
+  {
+    "language": "Marathi",
+    "nativeName": "मराठी",
+    "code": "mr",
+    "region": "in",
+    "supportedCountry": ["in"]
+  },
+  {
+    "language": "Persian",
+    "nativeName": "فارسی",
+    "code": "fa",
+    "region": "ir",
+    "supportedCountry": ["ir", "af", "tj"]
+  },
+  {
+    "language": "Portuguese",
+    "nativeName": "Português",
+    "code": "pt",
+    "region": "br",
+    "supportedCountry": ["br", "pt", "ao", "mz", "gw", "cv", "tl"]
+  },
+  {
+    "language": "Russian",
+    "nativeName": "Русский",
+    "code": "ru",
+    "region": "ru",
+    "supportedCountry": ["ru"]
+  },
+  {
+    "language": "Spanish",
+    "nativeName": "Español",
+    "code": "es",
+    "region": "es",
+    "supportedCountry": ["es", "mx", "ar", "co", "pe", "ve", "cl", "ec", "gt", "cu", "bo", "do", "hn", "py", "sv", "ni", "pr", "uy"]
+  },
+  {
+    "language": "Tamil",
+    "nativeName": "தமிழ்",
+    "code": "ta",
+    "region": "in",
+    "supportedCountry": ["in", "lk"]
+  },
+  {
+    "language": "Turkish",
+    "nativeName": "Türkçe",
+    "code": "tr",
+    "region": "tr",
+    "supportedCountry": ["tr", "cy", "de", "br"]
+  },
+  {
+    "language": "German",
+    "nativeName": "Deutsch",
+    "code": "de",
+    "region": "DE",
+    "supportedCountry": ["de"]
+  },{
+    "language": "Polish",
+    "nativeName": "Polski",
+    "code": "pl",
+    "region": "PL",
+    "supportedCountry": ["PL"]
+  },{
+    "language": "Urdu",
+    "nativeName": "اردو",
+    "code": "ur",
+    "region": "PK",
+    "supportedCountry": ["PK"]
+  },{
+    "language": "Italian",
+    "nativeName": "Italiana",
+    "code": "it",
+    "region": "IT",
+    "supportedCountry": ["IT"]
+  },
+  {
+    "language": "Chinese",
+    "nativeName": "中国人",
+    "code": "zh",
+    "region": "CN",
+    "supportedCountry": ["CN"]
+  }
+]

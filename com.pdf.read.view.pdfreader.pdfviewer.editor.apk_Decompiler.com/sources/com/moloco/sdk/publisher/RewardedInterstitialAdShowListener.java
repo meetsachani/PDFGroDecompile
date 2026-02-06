@@ -1,0 +1,11 @@
+package com.moloco.sdk.publisher;
+
+import org.jetbrains.annotations.NotNull;
+
+public interface RewardedInterstitialAdShowListener extends InterstitialAdShowListener {
+    void onRewardedVideoCompleted(@NotNull MolocoAd molocoAd);
+
+    void onRewardedVideoStarted(@NotNull MolocoAd molocoAd);
+
+    void onUserRewarded(@NotNull MolocoAd molocoAd);
+}

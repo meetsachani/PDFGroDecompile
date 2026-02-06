@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="36dp" android:width="36dp" android:viewportWidth="36" android:viewportHeight="36">
+    <group>
+        <clip-path android:pathData="M8,7h20v21h-20z"/>
+        <path android:fillColor="#00000000" android:pathData="M24,11m-3.25,0a3.25,3.25 0,1 1,6.5 0a3.25,3.25 0,1 1,-6.5 0" android:strokeColor="@color/set_arrow_right_color" android:strokeWidth="1.5"/>
+        <path android:fillColor="#00000000" android:pathData="M24,24m-3.25,0a3.25,3.25 0,1 1,6.5 0a3.25,3.25 0,1 1,-6.5 0" android:strokeColor="@color/set_arrow_right_color" android:strokeWidth="1.5"/>
+        <path android:fillColor="#00000000" android:pathData="M21,12L14,16" android:strokeColor="@color/set_arrow_right_color" android:strokeWidth="1.5"/>
+        <path android:fillColor="#00000000" android:pathData="M21,24L14,20" android:strokeColor="@color/set_arrow_right_color" android:strokeWidth="1.5"/>
+        <path android:fillColor="#00000000" android:pathData="M12,18m-3.25,0a3.25,3.25 0,1 1,6.5 0a3.25,3.25 0,1 1,-6.5 0" android:strokeColor="#e3342c" android:strokeWidth="1.5"/>
+    </group>
+</vector>

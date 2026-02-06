@@ -1,0 +1,19 @@
+package kotlinx.coroutines.channels;
+
+import kotlin.Pair;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.Lambda;
+import org.jetbrains.annotations.NotNull;
+
+final class ChannelsKt__DeprecatedKt$zip$1 extends Lambda implements Function2 {
+    public static final ChannelsKt__DeprecatedKt$zip$1 INSTANCE = new ChannelsKt__DeprecatedKt$zip$1();
+
+    public ChannelsKt__DeprecatedKt$zip$1() {
+        super(2);
+    }
+
+    @NotNull
+    public final Pair invoke(Object obj, Object obj2) {
+        return new Pair(obj, obj2);
+    }
+}

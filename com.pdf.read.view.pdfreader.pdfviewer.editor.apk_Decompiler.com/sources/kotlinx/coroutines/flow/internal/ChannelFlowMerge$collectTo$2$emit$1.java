@@ -1,0 +1,28 @@
+package kotlinx.coroutines.flow.internal;
+
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import oOOO0O0O.oO0oO0Oo.C8241eyd3OXAZgV;
+import oOOO0O0O.oO0oOoo.DxDJysLV5r;
+import oOOO0O0O.oOo00OoO.C9872eyd3OXAZgV;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+@C8241eyd3OXAZgV(c = "kotlinx.coroutines.flow.internal.ChannelFlowMerge$collectTo$2", f = "Merge.kt", l = {62}, m = "emit")
+final class ChannelFlowMerge$collectTo$2$emit$1 extends ContinuationImpl {
+    Object L$0;
+    Object L$1;
+    int label;
+    /* synthetic */ Object result;
+    final /* synthetic */ DxDJysLV5r this$0;
+
+    public ChannelFlowMerge$collectTo$2$emit$1(DxDJysLV5r dxDJysLV5r, C9872eyd3OXAZgV<? super ChannelFlowMerge$collectTo$2$emit$1> eyd3oxazgv) {
+        super(eyd3oxazgv);
+    }
+
+    @Nullable
+    public final Object invokeSuspend(@NotNull Object obj) {
+        this.result = obj;
+        this.label |= Integer.MIN_VALUE;
+        throw null;
+    }
+}

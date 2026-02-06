@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="horizontal" android:id="@+id/mainContainer" android:background="@drawable/bg_home_permission" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_5sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/_10sdp" android:paddingHorizontal="@dimen/_12sdp">
+        <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@+id/iconImage" android:layout_width="@dimen/_17sdp" android:layout_height="@dimen/_17sdp" android:src="@drawable/ic_home_permission"/>
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/app_text_color" android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/storage_access_required" android:layout_marginStart="@dimen/_6sdp" style="@style/SemiBoldBodyXMedium"/>
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/gray1" android:id="@+id/tvDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_6sdp" android:text="@string/storage_access_required_description" style="@style/MediumBodyXXSmall"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/constGo" android:background="@drawable/bg_home_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" android:paddingHorizontal="@dimen/_10sdp" android:paddingVertical="@dimen/_5sdp">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/caller_card_background_color_light" android:id="@+id/tvGo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_action_go" style="@style/BoldBodySmall"/>
+                <androidx.appcompat.widget.AppCompatImageView android:id="@+id/imgGo" android:layout_width="@dimen/_10sdp" android:layout_height="@dimen/_10sdp" android:src="@drawable/ic_next_arrow" android:layout_marginStart="@dimen/_3sdp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/rightImage" android:layout_width="@dimen/_70sdp" android:layout_height="@dimen/_70sdp" android:src="@drawable/img_home_permission" android:layout_marginStart="@dimen/_8sdp"/>
+    </LinearLayout>
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="bottom|left|center_vertical|center_horizontal|center|start" android:id="@+id/lottieHandView" android:layout_width="@dimen/_57sdp" android:layout_height="@dimen/_65sdp" android:translationX="@dimen/_27sdp" android:translationY="@dimen/_18sdp" app:lottie_autoPlay="false"/>
+</FrameLayout>

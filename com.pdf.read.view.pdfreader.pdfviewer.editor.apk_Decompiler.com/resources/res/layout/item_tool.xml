@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/toolItemLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/_5sdp">
+    <FrameLayout android:id="@+id/iconBackground" android:background="@drawable/bg_tool_circle" android:padding="@dimen/_8sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_5sdp" android:backgroundTint="@android:color/darker_gray" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <ImageView android:layout_gravity="center" android:id="@+id/toolIcon" android:layout_width="@dimen/_25sdp" android:layout_height="@dimen/_25sdp"/>
+    </FrameLayout>
+    <TextView android:textColor="@color/text_color_tool" android:gravity="center" android:id="@+id/toolLabel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_7sdp" android:text="@string/tool_label" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/iconBackground" style="@style/SemiBoldBodyXSmall"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

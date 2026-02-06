@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <padding android:right="@dimen/_5sdp"/>
+    <solid android:color="#0396ff"/>
+    <corners android:topLeftRadius="@dimen/_8sdp" android:topRightRadius="@dimen/_8sdp" android:bottomLeftRadius="0dp" android:bottomRightRadius="0dp"/>
+</shape>

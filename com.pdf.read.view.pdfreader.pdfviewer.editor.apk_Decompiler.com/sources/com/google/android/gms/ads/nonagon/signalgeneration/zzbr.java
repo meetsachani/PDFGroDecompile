@@ -1,0 +1,20 @@
+package com.google.android.gms.ads.nonagon.signalgeneration;
+
+import android.os.Bundle;
+import com.google.android.gms.ads.query.QueryInfoGenerationCallback;
+
+public final /* synthetic */ class zzbr implements Runnable {
+    public final /* synthetic */ TaggingLibraryJsInterface zza;
+    public final /* synthetic */ Bundle zzb;
+    public final /* synthetic */ QueryInfoGenerationCallback zzc;
+
+    public /* synthetic */ zzbr(TaggingLibraryJsInterface taggingLibraryJsInterface, Bundle bundle, QueryInfoGenerationCallback queryInfoGenerationCallback) {
+        this.zza = taggingLibraryJsInterface;
+        this.zzb = bundle;
+        this.zzc = queryInfoGenerationCallback;
+    }
+
+    public final void run() {
+        TaggingLibraryJsInterface.zzf(this.zza, this.zzb, this.zzc);
+    }
+}

@@ -1,0 +1,24 @@
+package com.google.android.gms.internal.ads;
+
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+
+public interface zzcn {
+    public static final ByteBuffer zza = ByteBuffer.allocateDirect(0).order(ByteOrder.nativeOrder());
+
+    zzcl zza(zzcl zzcl) throws zzcm;
+
+    ByteBuffer zzb();
+
+    void zzc();
+
+    void zzd();
+
+    void zze(ByteBuffer byteBuffer);
+
+    void zzf();
+
+    boolean zzg();
+
+    boolean zzh();
+}

@@ -1,0 +1,10 @@
+package com.google.android.gms.internal.ads;
+
+final class zzfnp implements Runnable {
+    public final void run() {
+        if (zzfns.zzc != null) {
+            zzfns.zzc.post(zzfns.zzd);
+            zzfns.zzc.postDelayed(zzfns.zze, 200);
+        }
+    }
+}

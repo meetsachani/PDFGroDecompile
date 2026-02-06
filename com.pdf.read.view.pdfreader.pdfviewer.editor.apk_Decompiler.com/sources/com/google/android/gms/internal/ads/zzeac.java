@@ -1,0 +1,27 @@
+package com.google.android.gms.internal.ads;
+
+import java.util.ArrayDeque;
+
+public final class zzeac implements zzhgr {
+    private final zzhha zza;
+    private final zzhha zzb;
+    private final zzhha zzc;
+    private final zzhha zzd;
+    private final zzhha zze;
+
+    private zzeac(zzhha zzhha, zzhha zzhha2, zzhha zzhha3, zzhha zzhha4, zzhha zzhha5, zzhha zzhha6, zzhha zzhha7, zzhha zzhha8) {
+        this.zza = zzhha;
+        this.zzb = zzhha4;
+        this.zzc = zzhha5;
+        this.zzd = zzhha6;
+        this.zze = zzhha8;
+    }
+
+    public static zzeac zza(zzhha zzhha, zzhha zzhha2, zzhha zzhha3, zzhha zzhha4, zzhha zzhha5, zzhha zzhha6, zzhha zzhha7, zzhha zzhha8) {
+        return new zzeac(zzhha, zzhha2, zzhha3, zzhha4, zzhha5, zzhha6, zzhha7, zzhha8);
+    }
+
+    public final /* bridge */ /* synthetic */ Object zzb() {
+        return new zzeab(((zzchl) this.zza).zza(), zzffu.zzc(), zzcij.zza(), ((zzchw) this.zzb).zzb(), ((zzeak) this.zzc).zzb(), (ArrayDeque) this.zzd.zzb(), zzcig.zza(), (zzfhx) this.zze.zzb());
+    }
+}

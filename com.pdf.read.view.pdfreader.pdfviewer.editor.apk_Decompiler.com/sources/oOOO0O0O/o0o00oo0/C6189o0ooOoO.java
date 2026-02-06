@@ -1,0 +1,65 @@
+package oOOO0O0O.o0o00oo0;
+
+import com.google.protobuf.MapFieldLite;
+import java.util.Map;
+
+/* renamed from: oOOO0O0O.o0o00oo0.o0ooOoO  reason: case insensitive filesystem */
+public final class C6189o0ooOoO implements o0ooOOo {
+    private static <K, V> int getSerializedSizeLite(int i, Object obj, Object obj2) {
+        MapFieldLite mapFieldLite = (MapFieldLite) obj;
+        C6188o0ooOO0 o0oooo0 = (C6188o0ooOO0) obj2;
+        int i2 = 0;
+        if (mapFieldLite.isEmpty()) {
+            return 0;
+        }
+        for (Map.Entry entry : mapFieldLite.entrySet()) {
+            i2 += o0oooo0.computeMessageSize(i, entry.getKey(), entry.getValue());
+        }
+        return i2;
+    }
+
+    private static <K, V> MapFieldLite<K, V> mergeFromLite(Object obj, Object obj2) {
+        MapFieldLite<K, V> mapFieldLite = (MapFieldLite) obj;
+        MapFieldLite mapFieldLite2 = (MapFieldLite) obj2;
+        if (!mapFieldLite2.isEmpty()) {
+            if (!mapFieldLite.isMutable()) {
+                mapFieldLite = mapFieldLite.mutableCopy();
+            }
+            mapFieldLite.mergeFrom(mapFieldLite2);
+        }
+        return mapFieldLite;
+    }
+
+    public Map<?, ?> forMapData(Object obj) {
+        return (MapFieldLite) obj;
+    }
+
+    public o00oO0O forMapMetadata(Object obj) {
+        return ((C6188o0ooOO0) obj).getMetadata();
+    }
+
+    public Map<?, ?> forMutableMapData(Object obj) {
+        return (MapFieldLite) obj;
+    }
+
+    public int getSerializedSize(int i, Object obj, Object obj2) {
+        return getSerializedSizeLite(i, obj, obj2);
+    }
+
+    public boolean isImmutable(Object obj) {
+        return !((MapFieldLite) obj).isMutable();
+    }
+
+    public Object mergeFrom(Object obj, Object obj2) {
+        return mergeFromLite(obj, obj2);
+    }
+
+    public Object newMapField(Object obj) {
+        return MapFieldLite.emptyMapField().mutableCopy();
+    }
+
+    public Object toImmutable(Object obj) {
+        ((MapFieldLite) obj).makeImmutable();
+        return obj;
+    }
+}

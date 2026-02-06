@@ -1,0 +1,21 @@
+package oOOO0O0O.Ooooo00;
+
+import oOOO0O0O.oO0oOO0O.C8255OooO0o0;
+
+/* renamed from: oOOO0O0O.Ooooo00.Oooo0OO  reason: case insensitive filesystem */
+public interface C0868Oooo0OO {
+    C0880OyIbF7L6XB DxDJysLV5r(long j, C0880OyIbF7L6XB oyIbF7L6XB, C0880OyIbF7L6XB oyIbF7L6XB2, C0880OyIbF7L6XB oyIbF7L6XB3);
+
+    boolean HISPj7KHQ7();
+
+    long Wja3o2vx62(C0880OyIbF7L6XB oyIbF7L6XB, C0880OyIbF7L6XB oyIbF7L6XB2, C0880OyIbF7L6XB oyIbF7L6XB3);
+
+    C0880OyIbF7L6XB cWbN6pumKk(long j, C0880OyIbF7L6XB oyIbF7L6XB, C0880OyIbF7L6XB oyIbF7L6XB2, C0880OyIbF7L6XB oyIbF7L6XB3);
+
+    C0880OyIbF7L6XB eyd3OXAZgV(C0880OyIbF7L6XB oyIbF7L6XB, C0880OyIbF7L6XB oyIbF7L6XB2, C0880OyIbF7L6XB oyIbF7L6XB3) {
+        C8255OooO0o0.OooOOO0(oyIbF7L6XB, "initialValue");
+        C8255OooO0o0.OooOOO0(oyIbF7L6XB2, "targetValue");
+        C8255OooO0o0.OooOOO0(oyIbF7L6XB3, "initialVelocity");
+        return DxDJysLV5r(Wja3o2vx62(oyIbF7L6XB, oyIbF7L6XB2, oyIbF7L6XB3), oyIbF7L6XB, oyIbF7L6XB2, oyIbF7L6XB3);
+    }
+}

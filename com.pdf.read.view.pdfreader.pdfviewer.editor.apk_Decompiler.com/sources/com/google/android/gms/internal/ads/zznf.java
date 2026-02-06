@@ -1,0 +1,23 @@
+package com.google.android.gms.internal.ads;
+
+import java.io.IOException;
+
+public final /* synthetic */ class zznf implements zzdw {
+    public final /* synthetic */ zzmp zza;
+    public final /* synthetic */ zzuy zzb;
+    public final /* synthetic */ zzvd zzc;
+    public final /* synthetic */ IOException zzd;
+    public final /* synthetic */ boolean zze;
+
+    public /* synthetic */ zznf(zzmp zzmp, zzuy zzuy, zzvd zzvd, IOException iOException, boolean z) {
+        this.zza = zzmp;
+        this.zzb = zzuy;
+        this.zzc = zzvd;
+        this.zzd = iOException;
+        this.zze = z;
+    }
+
+    public final void zza(Object obj) {
+        ((zzmr) obj).zzj(this.zza, this.zzb, this.zzc, this.zzd, this.zze);
+    }
+}

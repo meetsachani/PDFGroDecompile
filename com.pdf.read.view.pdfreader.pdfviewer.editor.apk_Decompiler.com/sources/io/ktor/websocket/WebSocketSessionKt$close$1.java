@@ -1,0 +1,27 @@
+package io.ktor.websocket;
+
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import oOOO0O0O.oO0OO0O.C7765OooOO0o;
+import oOOO0O0O.oO0OO0O.Wja3o2vx62;
+import oOOO0O0O.oO0oO0Oo.C8241eyd3OXAZgV;
+import oOOO0O0O.oOo00OoO.C9872eyd3OXAZgV;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+@C8241eyd3OXAZgV(c = "io.ktor.websocket.WebSocketSessionKt", f = "WebSocketSession.kt", l = {120, 121}, m = "close")
+final class WebSocketSessionKt$close$1 extends ContinuationImpl {
+    Object L$0;
+    int label;
+    /* synthetic */ Object result;
+
+    public WebSocketSessionKt$close$1(C9872eyd3OXAZgV<? super WebSocketSessionKt$close$1> eyd3oxazgv) {
+        super(eyd3oxazgv);
+    }
+
+    @Nullable
+    public final Object invokeSuspend(@NotNull Object obj) {
+        this.result = obj;
+        this.label |= Integer.MIN_VALUE;
+        return eyd3OXAZgV.HISPj7KHQ7((C7765OooOO0o) null, (Wja3o2vx62) null, this);
+    }
+}

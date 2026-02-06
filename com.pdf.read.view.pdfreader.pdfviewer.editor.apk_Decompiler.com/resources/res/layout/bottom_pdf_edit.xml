@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@+id/layoutBottomEdit" android:background="@drawable/pdf_preview_bg" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0">
+    <com.grow.pdfpro.views.BottomBtn android:id="@+id/btnDelete" android:visibility="gone" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" app:Bottom_Image="@drawable/ic_eraser"/>
+    <com.grow.pdfpro.views.BottomBtn android:id="@+id/btnHighLight" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" app:Bottom_Image="@drawable/ic_preview_highlight"/>
+    <com.grow.pdfpro.views.BottomBtn android:id="@+id/btnStroke" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" app:Bottom_Image="@drawable/ic_preview_strikethrough"/>
+    <com.grow.pdfpro.views.BottomBtn android:id="@+id/btnUnder" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" app:Bottom_Image="@drawable/ic_preview_underscore"/>
+    <com.grow.pdfpro.views.BottomBtn android:id="@+id/btnDraw" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" app:Bottom_Image="@drawable/ic_preview_draw"/>
+    <com.grow.pdfpro.views.BottomBtn android:id="@+id/btnCopy1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" app:Bottom_Image="@drawable/ic_preview_copy"/>
+</LinearLayout>

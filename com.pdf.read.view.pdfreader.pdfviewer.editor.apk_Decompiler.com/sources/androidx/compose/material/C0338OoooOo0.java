@@ -1,0 +1,444 @@
+package androidx.compose.material;
+
+import androidx.compose.ui.layout.HISPj7KHQ7;
+import java.util.Iterator;
+import java.util.List;
+import java.util.NoSuchElementException;
+import oOOO0O0O.OooooOo.C0971OooOoO;
+import oOOO0O0O.OooooOo.C0973OooOoOO;
+import oOOO0O0O.o0000OO.C1178OooOO0o;
+import oOOO0O0O.o0000OO.C1179OooOOOo;
+import oOOO0O0O.o0000OO.C1186OooOoO;
+import oOOO0O0O.o0000OO.OooOOO;
+import oOOO0O0O.o0000OO.OooOOO0;
+import oOOO0O0O.o000Ooo.C1483HISPj7KHQ7;
+import oOOO0O0O.oO0oOO0O.C8255OooO0o0;
+import oOOO0O0O.oO0oOOO.C8275HISPj7KHQ7;
+import oOOO0O0O.oOOoOoOO.C9591OooOO0o;
+
+/* renamed from: androidx.compose.material.OoooOo0  reason: case insensitive filesystem */
+public final class C0338OoooOo0 implements OooOOO0 {
+    /* access modifiers changed from: private */
+    public final float animationProgress;
+    /* access modifiers changed from: private */
+    public final C0971OooOoO paddingValues;
+    /* access modifiers changed from: private */
+    public final boolean singleLine;
+
+    public C0338OoooOo0(boolean z, float f, C0971OooOoO oooOoO) {
+        C8255OooO0o0.OooOOO0(oooOoO, "paddingValues");
+        this.singleLine = z;
+        this.animationProgress = f;
+        this.paddingValues = oooOoO;
+    }
+
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r3v1, resolved type: oOOO0O0O.o0000OO.OooO0O0} */
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r3v2, resolved type: oOOO0O0O.o0000OO.OooO0O0} */
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r6v5, resolved type: java.lang.Object} */
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r7v0, resolved type: oOOO0O0O.o0000OO.OooO0O0} */
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r3v4, resolved type: oOOO0O0O.o0000OO.OooO0O0} */
+    /* JADX WARNING: Multi-variable type inference failed */
+    /* Code decompiled incorrectly, please refer to instructions dump. */
+    public static int OooO00o(java.util.List r9, int r10, kotlin.jvm.functions.Function2 r11) {
+        /*
+            java.lang.Iterable r9 = (java.lang.Iterable) r9
+            java.util.Iterator r0 = r9.iterator()
+        L_0x0006:
+            boolean r1 = r0.hasNext()
+            if (r1 == 0) goto L_0x0111
+            java.lang.Object r1 = r0.next()
+            r2 = r1
+            oOOO0O0O.o0000OO.OooO0O0 r2 = (oOOO0O0O.o0000OO.OooO0O0) r2
+            java.lang.Object r2 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r2)
+            java.lang.String r3 = "TextField"
+            boolean r2 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r2, r3)
+            if (r2 == 0) goto L_0x0006
+            java.lang.Integer r0 = java.lang.Integer.valueOf(r10)
+            java.lang.Object r0 = r11.invoke(r1, r0)
+            java.lang.Number r0 = (java.lang.Number) r0
+            int r0 = r0.intValue()
+            java.util.Iterator r1 = r9.iterator()
+        L_0x0031:
+            boolean r2 = r1.hasNext()
+            r3 = 0
+            if (r2 == 0) goto L_0x004c
+            java.lang.Object r2 = r1.next()
+            r4 = r2
+            oOOO0O0O.o0000OO.OooO0O0 r4 = (oOOO0O0O.o0000OO.OooO0O0) r4
+            java.lang.Object r4 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r4)
+            java.lang.String r5 = "Label"
+            boolean r4 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r4, r5)
+            if (r4 == 0) goto L_0x0031
+            goto L_0x004d
+        L_0x004c:
+            r2 = r3
+        L_0x004d:
+            oOOO0O0O.o0000OO.OooO0O0 r2 = (oOOO0O0O.o0000OO.OooO0O0) r2
+            r1 = 0
+            if (r2 == 0) goto L_0x0061
+            java.lang.Integer r4 = java.lang.Integer.valueOf(r10)
+            java.lang.Object r2 = r11.invoke(r2, r4)
+            java.lang.Number r2 = (java.lang.Number) r2
+            int r2 = r2.intValue()
+            goto L_0x0062
+        L_0x0061:
+            r2 = r1
+        L_0x0062:
+            java.util.Iterator r4 = r9.iterator()
+        L_0x0066:
+            boolean r5 = r4.hasNext()
+            if (r5 == 0) goto L_0x0080
+            java.lang.Object r5 = r4.next()
+            r6 = r5
+            oOOO0O0O.o0000OO.OooO0O0 r6 = (oOOO0O0O.o0000OO.OooO0O0) r6
+            java.lang.Object r6 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r6)
+            java.lang.String r7 = "Trailing"
+            boolean r6 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r6, r7)
+            if (r6 == 0) goto L_0x0066
+            goto L_0x0081
+        L_0x0080:
+            r5 = r3
+        L_0x0081:
+            oOOO0O0O.o0000OO.OooO0O0 r5 = (oOOO0O0O.o0000OO.OooO0O0) r5
+            if (r5 == 0) goto L_0x0094
+            java.lang.Integer r4 = java.lang.Integer.valueOf(r10)
+            java.lang.Object r4 = r11.invoke(r5, r4)
+            java.lang.Number r4 = (java.lang.Number) r4
+            int r4 = r4.intValue()
+            goto L_0x0095
+        L_0x0094:
+            r4 = r1
+        L_0x0095:
+            java.util.Iterator r5 = r9.iterator()
+        L_0x0099:
+            boolean r6 = r5.hasNext()
+            if (r6 == 0) goto L_0x00b3
+            java.lang.Object r6 = r5.next()
+            r7 = r6
+            oOOO0O0O.o0000OO.OooO0O0 r7 = (oOOO0O0O.o0000OO.OooO0O0) r7
+            java.lang.Object r7 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r7)
+            java.lang.String r8 = "Leading"
+            boolean r7 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r7, r8)
+            if (r7 == 0) goto L_0x0099
+            goto L_0x00b4
+        L_0x00b3:
+            r6 = r3
+        L_0x00b4:
+            oOOO0O0O.o0000OO.OooO0O0 r6 = (oOOO0O0O.o0000OO.OooO0O0) r6
+            if (r6 == 0) goto L_0x00c7
+            java.lang.Integer r5 = java.lang.Integer.valueOf(r10)
+            java.lang.Object r5 = r11.invoke(r6, r5)
+            java.lang.Number r5 = (java.lang.Number) r5
+            int r5 = r5.intValue()
+            goto L_0x00c8
+        L_0x00c7:
+            r5 = r1
+        L_0x00c8:
+            java.util.Iterator r9 = r9.iterator()
+        L_0x00cc:
+            boolean r6 = r9.hasNext()
+            if (r6 == 0) goto L_0x00e6
+            java.lang.Object r6 = r9.next()
+            r7 = r6
+            oOOO0O0O.o0000OO.OooO0O0 r7 = (oOOO0O0O.o0000OO.OooO0O0) r7
+            java.lang.Object r7 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r7)
+            java.lang.String r8 = "Hint"
+            boolean r7 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r7, r8)
+            if (r7 == 0) goto L_0x00cc
+            r3 = r6
+        L_0x00e6:
+            oOOO0O0O.o0000OO.OooO0O0 r3 = (oOOO0O0O.o0000OO.OooO0O0) r3
+            if (r3 == 0) goto L_0x00f8
+            java.lang.Integer r9 = java.lang.Integer.valueOf(r10)
+            java.lang.Object r9 = r11.invoke(r3, r9)
+            java.lang.Number r9 = (java.lang.Number) r9
+            int r1 = r9.intValue()
+        L_0x00f8:
+            long r9 = androidx.compose.material.C0336OoooOOO.cWbN6pumKk()
+            int r11 = androidx.compose.material.C0337OoooOOo.HISPj7KHQ7
+            int r11 = java.lang.Math.max(r2, r1)
+            int r11 = java.lang.Math.max(r0, r11)
+            int r11 = r11 + r5
+            int r11 = r11 + r4
+            int r9 = oOOO0O0O.o000Ooo.C1483HISPj7KHQ7.OooO0O0(r9)
+            int r9 = java.lang.Math.max(r11, r9)
+            return r9
+        L_0x0111:
+            java.util.NoSuchElementException r9 = new java.util.NoSuchElementException
+            java.lang.String r10 = "Collection contains no element matching the predicate."
+            r9.<init>(r10)
+            throw r9
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.material.C0338OoooOo0.OooO00o(java.util.List, int, kotlin.jvm.functions.Function2):int");
+    }
+
+    public final OooOOO BsUTWEAMAI(C1179OooOOOo oooOOOo, List list, long j) {
+        Object obj;
+        Object obj2;
+        Object obj3;
+        int i;
+        Object obj4;
+        C0338OoooOo0 ooooOo0 = this;
+        C1179OooOOOo oooOOOo2 = oooOOOo;
+        C8255OooO0o0.OooOOO0(oooOOOo2, "$this$measure");
+        int OooOo00 = oooOOOo2.OooOo00(((C0973OooOoOO) ooooOo0.paddingValues).DxDJysLV5r());
+        int OooOo002 = oooOOOo2.OooOo00(((C0973OooOoOO) ooooOo0.paddingValues).HISPj7KHQ7());
+        int OooOo003 = oooOOOo2.OooOo00(C0337OoooOOo.BsUTWEAMAI());
+        long Wja3o2vx62 = C1483HISPj7KHQ7.Wja3o2vx62(j, 0, 0, 0, 0, 10);
+        Iterable<C1178OooOO0o> iterable = list;
+        Iterator it2 = iterable.iterator();
+        while (true) {
+            if (!it2.hasNext()) {
+                obj = null;
+                break;
+            }
+            obj = it2.next();
+            if (C8255OooO0o0.OooO0o(C9591OooOO0o.OooOOo0((C1178OooOO0o) obj), "Leading")) {
+                break;
+            }
+        }
+        C1178OooOO0o oooOO0o = (C1178OooOO0o) obj;
+        C1186OooOoO cWbN6pumKk = oooOO0o != null ? oooOO0o.cWbN6pumKk(Wja3o2vx62) : null;
+        int OyIbF7L6XB = C0336OoooOOO.OyIbF7L6XB(cWbN6pumKk);
+        Iterator it3 = iterable.iterator();
+        while (true) {
+            if (!it3.hasNext()) {
+                obj2 = null;
+                break;
+            }
+            obj2 = it3.next();
+            if (C8255OooO0o0.OooO0o(C9591OooOO0o.OooOOo0((C1178OooOO0o) obj2), "Trailing")) {
+                break;
+            }
+        }
+        C1178OooOO0o oooOO0o2 = (C1178OooOO0o) obj2;
+        C1186OooOoO cWbN6pumKk2 = oooOO0o2 != null ? oooOO0o2.cWbN6pumKk(C8275HISPj7KHQ7.OoooO00(-OyIbF7L6XB, 0, 2, Wja3o2vx62)) : null;
+        int OyIbF7L6XB2 = C0336OoooOOO.OyIbF7L6XB(cWbN6pumKk2) + OyIbF7L6XB;
+        int i2 = -OooOo002;
+        int i3 = -OyIbF7L6XB2;
+        long Oooo = C8275HISPj7KHQ7.Oooo(i3, i2, Wja3o2vx62);
+        Iterator it4 = iterable.iterator();
+        while (true) {
+            if (!it4.hasNext()) {
+                obj3 = null;
+                break;
+            }
+            obj3 = it4.next();
+            if (C8255OooO0o0.OooO0o(C9591OooOO0o.OooOOo0((C1178OooOO0o) obj3), "Label")) {
+                break;
+            }
+        }
+        C1178OooOO0o oooOO0o3 = (C1178OooOO0o) obj3;
+        C1186OooOoO cWbN6pumKk3 = oooOO0o3 != null ? oooOO0o3.cWbN6pumKk(Oooo) : null;
+        if (cWbN6pumKk3 != null) {
+            i = cWbN6pumKk3.OooO00o(HISPj7KHQ7.Wja3o2vx62());
+            if (i == Integer.MIN_VALUE) {
+                i = cWbN6pumKk3.OooO0oO();
+            }
+        } else {
+            i = 0;
+        }
+        int max = Math.max(i, OooOo00);
+        long Oooo2 = C8275HISPj7KHQ7.Oooo(i3, cWbN6pumKk3 != null ? (i2 - OooOo003) - max : (-OooOo00) - OooOo002, C1483HISPj7KHQ7.Wja3o2vx62(j, 0, 0, 0, 0, 11));
+        for (C1178OooOO0o oooOO0o4 : iterable) {
+            if (C8255OooO0o0.OooO0o(C9591OooOO0o.OooOOo0(oooOO0o4), "TextField")) {
+                C1186OooOoO cWbN6pumKk4 = oooOO0o4.cWbN6pumKk(Oooo2);
+                long Wja3o2vx622 = C1483HISPj7KHQ7.Wja3o2vx62(Oooo2, 0, 0, 0, 0, 14);
+                Iterator it5 = iterable.iterator();
+                while (true) {
+                    if (!it5.hasNext()) {
+                        obj4 = null;
+                        break;
+                    }
+                    obj4 = it5.next();
+                    if (C8255OooO0o0.OooO0o(C9591OooOO0o.OooOOo0((C1178OooOO0o) obj4), "Hint")) {
+                        break;
+                    }
+                }
+                C1178OooOO0o oooOO0o5 = (C1178OooOO0o) obj4;
+                C1186OooOoO cWbN6pumKk5 = oooOO0o5 != null ? oooOO0o5.cWbN6pumKk(Wja3o2vx622) : null;
+                int max2 = Math.max(Math.max(cWbN6pumKk4.OooOoOO(), Math.max(C0336OoooOOO.OyIbF7L6XB(cWbN6pumKk3), C0336OoooOOO.OyIbF7L6XB(cWbN6pumKk5))) + C0336OoooOOO.OyIbF7L6XB(cWbN6pumKk) + C0336OoooOOO.OyIbF7L6XB(cWbN6pumKk2), C1483HISPj7KHQ7.OooO0O0(j));
+                int Wja3o2vx623 = C0337OoooOOo.Wja3o2vx62(cWbN6pumKk4.OooO0oO(), cWbN6pumKk3 != null, max, C0336OoooOOO.SJowARcXwM(cWbN6pumKk), C0336OoooOOO.SJowARcXwM(cWbN6pumKk2), C0336OoooOOO.SJowARcXwM(cWbN6pumKk5), j, oooOOOo.R7N8DF4OVS(), ooooOo0.paddingValues);
+                TextFieldMeasurePolicy$measure$1 textFieldMeasurePolicy$measure$1 = r0;
+                int i4 = Wja3o2vx623;
+                TextFieldMeasurePolicy$measure$1 textFieldMeasurePolicy$measure$12 = new TextFieldMeasurePolicy$measure$1(cWbN6pumKk3, OooOo00, i, max2, Wja3o2vx623, cWbN6pumKk4, cWbN6pumKk5, cWbN6pumKk, cWbN6pumKk2, this, max, OooOo003, oooOOOo);
+                return oooOOOo2.OooOooo(max2, i4, kotlin.collections.HISPj7KHQ7.BsUTWEAMAI(), textFieldMeasurePolicy$measure$1);
+            }
+            ooooOo0 = this;
+        }
+        throw new NoSuchElementException("Collection contains no element matching the predicate.");
+    }
+
+    public final int DxDJysLV5r(C1179OooOOOo oooOOOo, List list, int i) {
+        C8255OooO0o0.OooOOO0(oooOOOo, "<this>");
+        return OooO00o(list, i, TextFieldMeasurePolicy$maxIntrinsicWidth$1.INSTANCE);
+    }
+
+    public final int HISPj7KHQ7(C1179OooOOOo oooOOOo, List list, int i) {
+        C8255OooO0o0.OooOOO0(oooOOOo, "<this>");
+        return OooO00o(list, i, TextFieldMeasurePolicy$minIntrinsicWidth$1.INSTANCE);
+    }
+
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r3v1, resolved type: oOOO0O0O.o0000OO.OooO0O0} */
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r3v2, resolved type: oOOO0O0O.o0000OO.OooO0O0} */
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r2v14, resolved type: java.lang.Object} */
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r7v1, resolved type: oOOO0O0O.o0000OO.OooO0O0} */
+    /* JADX DEBUG: Multi-variable search result rejected for TypeSearchVarInfo{r3v5, resolved type: oOOO0O0O.o0000OO.OooO0O0} */
+    /* JADX WARNING: Multi-variable type inference failed */
+    /* Code decompiled incorrectly, please refer to instructions dump. */
+    public final int OyIbF7L6XB(oOOO0O0O.o0000OO.C1179OooOOOo r12, java.util.List r13, int r14, kotlin.jvm.functions.Function2 r15) {
+        /*
+            r11 = this;
+            java.lang.Iterable r13 = (java.lang.Iterable) r13
+            java.util.Iterator r0 = r13.iterator()
+        L_0x0006:
+            boolean r1 = r0.hasNext()
+            if (r1 == 0) goto L_0x0115
+            java.lang.Object r1 = r0.next()
+            r2 = r1
+            oOOO0O0O.o0000OO.OooO0O0 r2 = (oOOO0O0O.o0000OO.OooO0O0) r2
+            java.lang.Object r2 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r2)
+            java.lang.String r3 = "TextField"
+            boolean r2 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r2, r3)
+            if (r2 == 0) goto L_0x0006
+            java.lang.Integer r0 = java.lang.Integer.valueOf(r14)
+            java.lang.Object r0 = r15.invoke(r1, r0)
+            java.lang.Number r0 = (java.lang.Number) r0
+            int r1 = r0.intValue()
+            java.util.Iterator r0 = r13.iterator()
+        L_0x0031:
+            boolean r2 = r0.hasNext()
+            r3 = 0
+            if (r2 == 0) goto L_0x004c
+            java.lang.Object r2 = r0.next()
+            r4 = r2
+            oOOO0O0O.o0000OO.OooO0O0 r4 = (oOOO0O0O.o0000OO.OooO0O0) r4
+            java.lang.Object r4 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r4)
+            java.lang.String r5 = "Label"
+            boolean r4 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r4, r5)
+            if (r4 == 0) goto L_0x0031
+            goto L_0x004d
+        L_0x004c:
+            r2 = r3
+        L_0x004d:
+            oOOO0O0O.o0000OO.OooO0O0 r2 = (oOOO0O0O.o0000OO.OooO0O0) r2
+            r0 = 0
+            if (r2 == 0) goto L_0x0062
+            java.lang.Integer r4 = java.lang.Integer.valueOf(r14)
+            java.lang.Object r2 = r15.invoke(r2, r4)
+            java.lang.Number r2 = (java.lang.Number) r2
+            int r2 = r2.intValue()
+            r4 = r2
+            goto L_0x0063
+        L_0x0062:
+            r4 = r0
+        L_0x0063:
+            java.util.Iterator r2 = r13.iterator()
+        L_0x0067:
+            boolean r5 = r2.hasNext()
+            if (r5 == 0) goto L_0x0081
+            java.lang.Object r5 = r2.next()
+            r6 = r5
+            oOOO0O0O.o0000OO.OooO0O0 r6 = (oOOO0O0O.o0000OO.OooO0O0) r6
+            java.lang.Object r6 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r6)
+            java.lang.String r7 = "Trailing"
+            boolean r6 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r6, r7)
+            if (r6 == 0) goto L_0x0067
+            goto L_0x0082
+        L_0x0081:
+            r5 = r3
+        L_0x0082:
+            oOOO0O0O.o0000OO.OooO0O0 r5 = (oOOO0O0O.o0000OO.OooO0O0) r5
+            if (r5 == 0) goto L_0x0096
+            java.lang.Integer r2 = java.lang.Integer.valueOf(r14)
+            java.lang.Object r2 = r15.invoke(r5, r2)
+            java.lang.Number r2 = (java.lang.Number) r2
+            int r2 = r2.intValue()
+            r5 = r2
+            goto L_0x0097
+        L_0x0096:
+            r5 = r0
+        L_0x0097:
+            java.util.Iterator r2 = r13.iterator()
+        L_0x009b:
+            boolean r6 = r2.hasNext()
+            if (r6 == 0) goto L_0x00b5
+            java.lang.Object r6 = r2.next()
+            r7 = r6
+            oOOO0O0O.o0000OO.OooO0O0 r7 = (oOOO0O0O.o0000OO.OooO0O0) r7
+            java.lang.Object r7 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r7)
+            java.lang.String r8 = "Leading"
+            boolean r7 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r7, r8)
+            if (r7 == 0) goto L_0x009b
+            goto L_0x00b6
+        L_0x00b5:
+            r6 = r3
+        L_0x00b6:
+            oOOO0O0O.o0000OO.OooO0O0 r6 = (oOOO0O0O.o0000OO.OooO0O0) r6
+            if (r6 == 0) goto L_0x00ca
+            java.lang.Integer r2 = java.lang.Integer.valueOf(r14)
+            java.lang.Object r2 = r15.invoke(r6, r2)
+            java.lang.Number r2 = (java.lang.Number) r2
+            int r2 = r2.intValue()
+            r6 = r2
+            goto L_0x00cb
+        L_0x00ca:
+            r6 = r0
+        L_0x00cb:
+            java.util.Iterator r13 = r13.iterator()
+        L_0x00cf:
+            boolean r2 = r13.hasNext()
+            if (r2 == 0) goto L_0x00e9
+            java.lang.Object r2 = r13.next()
+            r7 = r2
+            oOOO0O0O.o0000OO.OooO0O0 r7 = (oOOO0O0O.o0000OO.OooO0O0) r7
+            java.lang.Object r7 = androidx.compose.material.C0336OoooOOO.BsUTWEAMAI(r7)
+            java.lang.String r8 = "Hint"
+            boolean r7 = oOOO0O0O.oO0oOO0O.C8255OooO0o0.OooO0o(r7, r8)
+            if (r7 == 0) goto L_0x00cf
+            r3 = r2
+        L_0x00e9:
+            oOOO0O0O.o0000OO.OooO0O0 r3 = (oOOO0O0O.o0000OO.OooO0O0) r3
+            if (r3 == 0) goto L_0x00fc
+            java.lang.Integer r13 = java.lang.Integer.valueOf(r14)
+            java.lang.Object r13 = r15.invoke(r3, r13)
+            java.lang.Number r13 = (java.lang.Number) r13
+            int r13 = r13.intValue()
+            goto L_0x00fd
+        L_0x00fc:
+            r13 = r0
+        L_0x00fd:
+            if (r4 <= 0) goto L_0x0102
+            r14 = 1
+            r2 = r14
+            goto L_0x0103
+        L_0x0102:
+            r2 = r0
+        L_0x0103:
+            long r7 = androidx.compose.material.C0336OoooOOO.cWbN6pumKk()
+            float r9 = r12.R7N8DF4OVS()
+            oOOO0O0O.OooooOo.OooOoO r10 = r11.paddingValues
+            r3 = r4
+            r4 = r6
+            r6 = r13
+            int r12 = androidx.compose.material.C0337OoooOOo.Wja3o2vx62(r1, r2, r3, r4, r5, r6, r7, r9, r10)
+            return r12
+        L_0x0115:
+            java.util.NoSuchElementException r12 = new java.util.NoSuchElementException
+            java.lang.String r13 = "Collection contains no element matching the predicate."
+            r12.<init>(r13)
+            throw r12
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.material.C0338OoooOo0.OyIbF7L6XB(oOOO0O0O.o0000OO.OooOOOo, java.util.List, int, kotlin.jvm.functions.Function2):int");
+    }
+
+    public final int Wja3o2vx62(C1179OooOOOo oooOOOo, List list, int i) {
+        C8255OooO0o0.OooOOO0(oooOOOo, "<this>");
+        return OyIbF7L6XB(oooOOOo, list, i, TextFieldMeasurePolicy$minIntrinsicHeight$1.INSTANCE);
+    }
+
+    public final int eyd3OXAZgV(C1179OooOOOo oooOOOo, List list, int i) {
+        C8255OooO0o0.OooOOO0(oooOOOo, "<this>");
+        return OyIbF7L6XB(oooOOOo, list, i, TextFieldMeasurePolicy$maxIntrinsicHeight$1.INSTANCE);
+    }
+}

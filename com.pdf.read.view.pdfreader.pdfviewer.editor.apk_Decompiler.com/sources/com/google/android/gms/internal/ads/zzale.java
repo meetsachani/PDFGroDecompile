@@ -1,0 +1,23 @@
+package com.google.android.gms.internal.ads;
+
+import android.util.SparseArray;
+import androidx.annotation.Nullable;
+
+final class zzale {
+    public final int zza;
+    public final int zzb;
+    public final SparseArray zzc = new SparseArray();
+    public final SparseArray zzd = new SparseArray();
+    public final SparseArray zze = new SparseArray();
+    public final SparseArray zzf = new SparseArray();
+    public final SparseArray zzg = new SparseArray();
+    @Nullable
+    public zzaky zzh;
+    @Nullable
+    public zzala zzi;
+
+    public zzale(int i, int i2) {
+        this.zza = i;
+        this.zzb = i2;
+    }
+}

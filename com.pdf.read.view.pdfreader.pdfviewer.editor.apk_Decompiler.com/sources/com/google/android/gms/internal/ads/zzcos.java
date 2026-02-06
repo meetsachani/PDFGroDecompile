@@ -1,0 +1,30 @@
+package com.google.android.gms.internal.ads;
+
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.annotation.Nullable;
+import com.google.android.gms.ads.internal.client.zzed;
+import com.google.android.gms.ads.internal.client.zzr;
+
+public abstract class zzcos extends zzcra {
+    public zzcos(zzcqz zzcqz) {
+        super(zzcqz);
+    }
+
+    public abstract int zza();
+
+    public abstract int zzc();
+
+    public abstract View zzd();
+
+    @Nullable
+    public abstract zzed zze();
+
+    public abstract zzfcb zzf();
+
+    public abstract zzfcb zzg();
+
+    public abstract void zzh();
+
+    public abstract void zzi(ViewGroup viewGroup, zzr zzr);
+}

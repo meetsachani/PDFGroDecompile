@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <View android:layout_gravity="center_vertical" android:id="@+id/bar" android:background="@color/colorWhite" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_1sdp" android:layout_marginLeft="@dimen/_5sdp" android:layout_marginRight="@dimen/_5sdp"/>
+    <com.artifex.sonui.editor.SOTextView android:textSize="24dp" android:textColor="@color/colorWhite" android:layout_gravity="center_vertical" android:id="@+id/value" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_7sdp"/>
+</LinearLayout>

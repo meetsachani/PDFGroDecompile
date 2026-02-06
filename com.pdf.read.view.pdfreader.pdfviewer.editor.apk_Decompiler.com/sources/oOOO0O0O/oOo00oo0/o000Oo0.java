@@ -1,0 +1,33 @@
+package oOOO0O0O.oOo00Oo0;
+
+public abstract /* synthetic */ class o000Oo0 {
+    public static final /* synthetic */ int[] HISPj7KHQ7;
+
+    /* JADX WARNING: Can't wrap try/catch for region: R(6:0|1|2|3|4|6) */
+    /* JADX WARNING: Code restructure failed: missing block: B:7:?, code lost:
+        return;
+     */
+    /* JADX WARNING: Failed to process nested try/catch */
+    /* JADX WARNING: Missing exception handler attribute for start block: B:3:0x0012 */
+    static {
+        /*
+            com.ping.comed.collect.BoundType[] r0 = com.ping.comed.collect.BoundType.values()
+            int r0 = r0.length
+            int[] r0 = new int[r0]
+            HISPj7KHQ7 = r0
+            com.ping.comed.collect.BoundType r1 = com.ping.comed.collect.BoundType.OPEN     // Catch:{ NoSuchFieldError -> 0x0012 }
+            int r1 = r1.ordinal()     // Catch:{ NoSuchFieldError -> 0x0012 }
+            r2 = 1
+            r0[r1] = r2     // Catch:{ NoSuchFieldError -> 0x0012 }
+        L_0x0012:
+            int[] r0 = HISPj7KHQ7     // Catch:{ NoSuchFieldError -> 0x001d }
+            com.ping.comed.collect.BoundType r1 = com.ping.comed.collect.BoundType.CLOSED     // Catch:{ NoSuchFieldError -> 0x001d }
+            int r1 = r1.ordinal()     // Catch:{ NoSuchFieldError -> 0x001d }
+            r2 = 2
+            r0[r1] = r2     // Catch:{ NoSuchFieldError -> 0x001d }
+        L_0x001d:
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: oOOO0O0O.oOo00Oo0.o000Oo0.<clinit>():void");
+    }
+}

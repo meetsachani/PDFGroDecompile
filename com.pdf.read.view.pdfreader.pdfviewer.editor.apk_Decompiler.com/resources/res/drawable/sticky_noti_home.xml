@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="43dp" android:width="43dp" android:viewportWidth="43" android:viewportHeight="43">
+    <path android:fillColor="#fff6f6" android:pathData="M0,12.315C0,5.514 5.514,0 12.315,0H30.158C36.959,0 42.473,5.514 42.473,12.315V30.158C42.473,36.959 36.959,42.473 30.158,42.473H12.315C5.514,42.473 0,36.959 0,30.158V12.315Z"/>
+    <path android:fillColor="@drawable/$sticky_noti_home__0" android:pathData="M19.307,12.057L12.377,17.607C11.597,18.226 11.097,19.537 11.267,20.517L12.597,28.476C12.837,29.896 14.197,31.046 15.637,31.046H26.837C28.267,31.046 29.637,29.886 29.877,28.476L31.207,20.517C31.367,19.537 30.867,18.226 30.097,17.607L23.167,12.066C22.097,11.207 20.367,11.207 19.307,12.057Z" android:strokeColor="@drawable/$sticky_noti_home__1" android:strokeWidth="1.5" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#00000000" android:pathData="M19.236,26.236H23.236" android:strokeColor="#fff6f6" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+</vector>

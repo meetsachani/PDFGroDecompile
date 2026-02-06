@@ -1,0 +1,33 @@
+package com.bumptech.glide.load;
+
+import androidx.annotation.Nullable;
+import java.io.IOException;
+import oOOO0O0O.o000ooo0.OooOOO0;
+
+public final class HttpException extends IOException {
+    public static final int UNKNOWN = -1;
+    private static final long serialVersionUID = 1;
+    private final int statusCode;
+
+    public HttpException(int i) {
+        this("Http request failed", i);
+    }
+
+    public int getStatusCode() {
+        return this.statusCode;
+    }
+
+    @Deprecated
+    public HttpException(String str) {
+        this(str, -1);
+    }
+
+    public HttpException(String str, int i) {
+        this(str, i, (Throwable) null);
+    }
+
+    public HttpException(String str, int i, @Nullable Throwable th) {
+        super(OooOOO0.OyIbF7L6XB(str, ", status code: ", i), th);
+        this.statusCode = i;
+    }
+}

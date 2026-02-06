@@ -1,0 +1,17 @@
+package com.google.android.gms.internal.ads;
+
+public final class zzcaj extends zzcak {
+    private final Object zza;
+
+    private zzcaj(Object obj) {
+        this.zza = obj;
+    }
+
+    public static zzcaj zza(Object obj) {
+        return new zzcaj(obj);
+    }
+
+    public final void zzb() {
+        zzc(this.zza);
+    }
+}

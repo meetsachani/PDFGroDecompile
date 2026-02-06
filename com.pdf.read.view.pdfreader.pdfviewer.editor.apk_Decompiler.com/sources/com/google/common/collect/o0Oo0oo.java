@@ -1,0 +1,227 @@
+package com.google.common.collect;
+
+import com.mbridge.msdk.foundation.entity.CampaignEx;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.Iterator;
+import java.util.List;
+import oOOO0O0O.o0Ooo.C5257o000OoOO;
+import oOOO0O0O.o0Ooo.o00;
+import oOOO0O0O.o0Ooo0oO.C5368OooO0o;
+import oOOO0O0O.oO0oOOO.C8275HISPj7KHQ7;
+
+public abstract class o0Oo0oo implements Comparator {
+    static final int LEFT_IS_GREATER = 1;
+    static final int RIGHT_IS_GREATER = -1;
+
+    public static o0Oo0oo allEqual() {
+        return AllEqualOrdering.INSTANCE;
+    }
+
+    public static o0Oo0oo arbitrary() {
+        return C5257o000OoOO.HISPj7KHQ7;
+    }
+
+    public static <T> o0Oo0oo explicit(List<T> list) {
+        return new ExplicitOrdering(list);
+    }
+
+    public static <T> o0Oo0oo from(Comparator<T> comparator) {
+        if (comparator instanceof o0Oo0oo) {
+            return (o0Oo0oo) comparator;
+        }
+        return new ComparatorOrdering(comparator);
+    }
+
+    public static <C extends Comparable> o0Oo0oo natural() {
+        return NaturalOrdering.INSTANCE;
+    }
+
+    public static o0Oo0oo usingToString() {
+        return UsingToStringOrdering.INSTANCE;
+    }
+
+    @Deprecated
+    public int binarySearch(List<Object> list, Object obj) {
+        return Collections.binarySearch(list, obj, this);
+    }
+
+    public <U> o0Oo0oo compound(Comparator<? super U> comparator) {
+        comparator.getClass();
+        return new CompoundOrdering(this, comparator);
+    }
+
+    public <E> List<E> greatestOf(Iterable<E> iterable, int i) {
+        return reverse().leastOf(iterable, i);
+    }
+
+    public <E> ImmutableList<E> immutableSortedCopy(Iterable<E> iterable) {
+        return ImmutableList.sortedCopyOf(this, iterable);
+    }
+
+    public boolean isOrdered(Iterable<Object> iterable) {
+        Iterator<Object> it2 = iterable.iterator();
+        if (!it2.hasNext()) {
+            return true;
+        }
+        Object next = it2.next();
+        while (it2.hasNext()) {
+            Object next2 = it2.next();
+            if (compare(next, next2) > 0) {
+                return false;
+            }
+            next = next2;
+        }
+        return true;
+    }
+
+    public boolean isStrictlyOrdered(Iterable<Object> iterable) {
+        Iterator<Object> it2 = iterable.iterator();
+        if (!it2.hasNext()) {
+            return true;
+        }
+        Object next = it2.next();
+        while (it2.hasNext()) {
+            Object next2 = it2.next();
+            if (compare(next, next2) >= 0) {
+                return false;
+            }
+            next = next2;
+        }
+        return true;
+    }
+
+    public <E> List<E> leastOf(Iterable<E> iterable, int i) {
+        if (iterable instanceof Collection) {
+            Collection collection = (Collection) iterable;
+            if (((long) collection.size()) <= ((long) i) * 2) {
+                Object[] array = collection.toArray();
+                Arrays.sort(array, this);
+                if (array.length > i) {
+                    array = Arrays.copyOf(array, i);
+                }
+                return Collections.unmodifiableList(Arrays.asList(array));
+            }
+        }
+        return leastOf(iterable.iterator(), i);
+    }
+
+    public <S> o0Oo0oo lexicographical() {
+        return new LexicographicalOrdering(this);
+    }
+
+    public <E> E max(Iterator<E> it2) {
+        E next = it2.next();
+        while (it2.hasNext()) {
+            next = max(next, it2.next());
+        }
+        return next;
+    }
+
+    public <E> E min(Iterator<E> it2) {
+        E next = it2.next();
+        while (it2.hasNext()) {
+            next = min(next, it2.next());
+        }
+        return next;
+    }
+
+    public <S> o0Oo0oo nullsFirst() {
+        return new NullsFirstOrdering(this);
+    }
+
+    public <S> o0Oo0oo nullsLast() {
+        return new NullsLastOrdering(this);
+    }
+
+    public <T2> o0Oo0oo onKeys() {
+        return onResultOf(Maps$EntryFunction.KEY);
+    }
+
+    public <F> o0Oo0oo onResultOf(C5368OooO0o oooO0o) {
+        return new ByFunctionOrdering(oooO0o, this);
+    }
+
+    public <S> o0Oo0oo reverse() {
+        return new ReverseOrdering(this);
+    }
+
+    public <E> List<E> sortedCopy(Iterable<E> iterable) {
+        Object[] array = (iterable instanceof Collection ? (Collection) iterable : C4924OoooOoO.OooOO0o(iterable.iterator())).toArray();
+        Arrays.sort(array, this);
+        return C4924OoooOoO.OooOO0O(Arrays.asList(array));
+    }
+
+    public static <T> o0Oo0oo explicit(T t, T... tArr) {
+        return explicit(new Lists$OnePlusArrayList(t, tArr));
+    }
+
+    public <E> List<E> greatestOf(Iterator<E> it2, int i) {
+        return reverse().leastOf(it2, i);
+    }
+
+    public static <T> o0Oo0oo compound(Iterable<? extends Comparator<? super T>> iterable) {
+        return new CompoundOrdering(iterable);
+    }
+
+    @Deprecated
+    public static <T> o0Oo0oo from(o0Oo0oo o0oo0oo) {
+        o0oo0oo.getClass();
+        return o0oo0oo;
+    }
+
+    public <E> E max(Iterable<E> iterable) {
+        return max(iterable.iterator());
+    }
+
+    public <E> E min(Iterable<E> iterable) {
+        return min(iterable.iterator());
+    }
+
+    public <E> E max(E e, E e2) {
+        return compare(e, e2) >= 0 ? e : e2;
+    }
+
+    public <E> E min(E e, E e2) {
+        return compare(e, e2) <= 0 ? e : e2;
+    }
+
+    public <E> E max(E e, E e2, E e3, E... eArr) {
+        E max = max(max(e, e2), e3);
+        for (E max2 : eArr) {
+            max = max(max, max2);
+        }
+        return max;
+    }
+
+    public <E> E min(E e, E e2, E e3, E... eArr) {
+        E min = min(min(e, e2), e3);
+        for (E min2 : eArr) {
+            min = min(min, min2);
+        }
+        return min;
+    }
+
+    public <E> List<E> leastOf(Iterator<E> it2, int i) {
+        it2.getClass();
+        C8275HISPj7KHQ7.OooO(i, CampaignEx.JSON_KEY_AD_K);
+        if (i == 0 || !it2.hasNext()) {
+            return Collections.emptyList();
+        }
+        if (i >= 1073741823) {
+            ArrayList OooOO0o = C4924OoooOoO.OooOO0o(it2);
+            Collections.sort(OooOO0o, this);
+            if (OooOO0o.size() > i) {
+                OooOO0o.subList(i, OooOO0o.size()).clear();
+            }
+            OooOO0o.trimToSize();
+            return Collections.unmodifiableList(OooOO0o);
+        }
+        o00 o00 = new o00(this, i);
+        o00.HISPj7KHQ7(it2);
+        return o00.Wja3o2vx62();
+    }
+}

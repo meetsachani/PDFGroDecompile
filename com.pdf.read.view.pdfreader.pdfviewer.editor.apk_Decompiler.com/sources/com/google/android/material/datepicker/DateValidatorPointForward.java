@@ -1,0 +1,42 @@
+package com.google.android.material.datepicker;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.material.datepicker.CalendarConstraints;
+import java.util.Arrays;
+import oOOO0O0O.o0OoOOoO.C5063DxDJysLV5r;
+
+public class DateValidatorPointForward implements CalendarConstraints.DateValidator {
+    public static final Parcelable.Creator<DateValidatorPointForward> CREATOR = new C5063DxDJysLV5r(1);
+    private final long point;
+
+    public DateValidatorPointForward(long j) {
+        this.point = j;
+    }
+
+    public final boolean OooOOO(long j) {
+        return j >= this.point;
+    }
+
+    public final int describeContents() {
+        return 0;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof DateValidatorPointForward)) {
+            return false;
+        }
+        return this.point == ((DateValidatorPointForward) obj).point;
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Long.valueOf(this.point)});
+    }
+
+    public final void writeToParcel(Parcel parcel, int i) {
+        parcel.writeLong(this.point);
+    }
+}

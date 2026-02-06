@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:gravity="center" android:orientation="horizontal" android:id="@+id/mainRoot" android:background="@drawable/sticky_notification_bg" android:layout_width="match_parent" android:layout_height="75dp">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/snButtonhome" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="4dp">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_marginTop="8dp" android:src="@drawable/sticky_noti_home"/>
+        <TextView android:textSize="10dp" android:textStyle="bold" android:textColor="@color/home_tab_all_color" android:gravity="center" android:id="@+id/snTextHome" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/sn_home" android:singleLine="true"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/snButtonRecent" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="4dp">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_marginTop="8dp" android:src="@drawable/sticky_noti_recent"/>
+        <TextView android:textSize="10dp" android:textStyle="bold" android:textColor="@color/home_tab_all_color" android:gravity="center" android:id="@+id/snTextRecent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/sn_recent" android:singleLine="true"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/snButtonFav" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="4dp">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_marginTop="8dp" android:src="@drawable/sticky_noti_fav"/>
+        <TextView android:textSize="10dp" android:textStyle="bold" android:textColor="@color/home_tab_all_color" android:gravity="center" android:id="@+id/snTextFav" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/sn_fav" android:singleLine="true"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/snButtonTools" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="4dp">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_marginTop="8dp" android:src="@drawable/sticky_noti_tool"/>
+        <TextView android:textSize="10dp" android:textStyle="bold" android:textColor="@color/home_tab_all_color" android:gravity="center" android:id="@+id/snTextTools" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/sn_tools" android:singleLine="true"/>
+    </LinearLayout>
+</LinearLayout>

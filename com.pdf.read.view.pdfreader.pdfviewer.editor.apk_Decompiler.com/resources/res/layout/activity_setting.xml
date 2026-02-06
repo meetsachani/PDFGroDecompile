@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/main" android:background="@color/common_background_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingVertical="@dimen/_10sdp">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/toolbar_settings" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:layout_marginTop="10dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@+id/toolbar_back_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_back" android:layout_marginStart="@dimen/_13sdp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toStartOf="@+id/toolbar_title" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="18sp" android:textColor="@color/app_text_color" android:id="@+id/toolbar_title" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/setting" android:fontFamily="@font/lato_bold" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@+id/toolbar_back_icon" app:layout_constraintTop_toTopOf="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@+id/divider" android:background="@color/color_line_main" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="2dp" app:layout_constraintBottom_toTopOf="@+id/scroll_view" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/toolbar_settings"/>
+    <androidx.core.widget.NestedScrollView android:id="@+id/scroll_view" android:layout_width="match_parent" android:layout_height="0dp" android:fillViewport="true" app:layout_constraintBottom_toTopOf="@+id/flNative" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/divider">
+        <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.pdf.read.view.pdfreader.pdfviewer.editor.base.utils.round_corner.RoundCornerConstraintLayout android:layout_gravity="center" android:id="@+id/removeadsMain" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/_10sdp" app:corner_radius="@dimen/_15sdp">
+                <androidx.appcompat.widget.LinearLayoutCompat android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/llPremiumBanner" android:layout_width="match_parent" android:layout_height="0dp" app:layout_constraintDimensionRatio="4.91:1" app:layout_constraintRight_toRightOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivPremiumIcon" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_50sdp" android:layout_marginStart="@dimen/_17sdp" android:paddingVertical="@dimen/_2sdp"/>
+                    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="#5f2b00" android:id="@+id/tvPremiumTitile" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/BoldBodyXLarge"/>
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="#5f2b00" android:id="@+id/tvPremiumDisc" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/RegularBodyXXMedium"/>
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivPremiumArrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_premium_arrow" android:layout_marginEnd="@dimen/_20sdp"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                <androidx.appcompat.widget.AppCompatImageView android:id="@+id/ivSlideEffect" android:layout_width="wrap_content" android:layout_height="0dp" android:scaleType="center" android:adjustViewBounds="true" android:alpha="0.3" android:translationX="-65dp" android:scaleY="8" android:rotation="25" app:layout_constraintBottom_toBottomOf="@+id/removeadsMain" app:layout_constraintTop_toTopOf="@+id/removeadsMain" app:srcCompat="@drawable/effect_subscription_button"/>
+            </com.pdf.read.view.pdfreader.pdfviewer.editor.base.utils.round_corner.RoundCornerConstraintLayout>
+            <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_10sdp">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/app_sub_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_5sdp" android:text="@string/setting_general" style="@style/SemiBoldBodyXMedium"/>
+                <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/fileManagerLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_file_manager"/>
+                    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/navigation_file_manager" style="@style/SettingItemTitle"/>
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/access_and_manage_your_document" style="@style/SettingItemSubtitle"/>
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/languageLayout" android:layout_marginTop="@dimen/_3sdp" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_language_setting"/>
+                    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/navigation_language" style="@style/SettingItemTitle"/>
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@+id/tvSelectedLanguage" android:text="@string/text_english" style="@style/SettingItemSubtitle"/>
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/themeLayout" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_theme"/>
+                    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/messages_header" style="@style/SettingItemTitle"/>
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@+id/textMode" android:text="@string/text_system_default" style="@style/SettingItemSubtitle"/>
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/gameLayout" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_games"/>
+                    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/navigation_games" style="@style/SettingItemTitle"/>
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                <LinearLayout android:id="@+id/callSettingLayout" style="@style/SettingItem">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_call"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/after_call_feature" android:maxEms="11" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                    <ImageView android:layout_gravity="top" android:id="@+id/callSettingsRedDot" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_5sdp" android:src="@drawable/red_dot" android:layout_marginStart="@dimen/_3sdp" android:layout_marginEnd="@dimen/_5sdp"/>
+                    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/installUninstallLayout" style="@style/SettingItem">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_adjustement"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/install_uninstall_monitoring" android:maxEms="11" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                    <ImageView android:layout_gravity="top" android:id="@+id/installUninstallSettingsRedDot" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_5sdp" android:src="@drawable/red_dot" android:layout_marginStart="@dimen/_3sdp" android:layout_marginEnd="@dimen/_5sdp"/>
+                    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </LinearLayout>
+                <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/llDefaultReader" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_default_reader"/>
+                    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/default_reader" style="@style/SettingItemTitle"/>
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                <LinearLayout android:id="@+id/familyAppLayout" style="@style/SettingItem">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_family_app_setting"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/navigation_family_apps" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                    <ImageView android:layout_gravity="top" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_5sdp" android:src="@drawable/red_dot" android:layout_marginStart="@dimen/_3sdp" android:layout_marginEnd="@dimen/_5sdp"/>
+                    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+                </LinearLayout>
+                <TextView android:textColor="@color/app_sub_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:text="@string/setting_other" style="@style/SemiBoldBodyXMedium"/>
+                <LinearLayout android:id="@+id/MangeSubscriptionLayout" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_manage_subscription"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/my_subscription" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/RevokeConsentLayout" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_revoke_consent"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/revoke_consent" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/shareLayout" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_setting_share"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/str_action_share" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                </LinearLayout>
+                <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/rateUSLayout" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_rate_us"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/rate_us" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/feedbackLayout" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_feedback_and_suggestion"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/navigation_feedback_or_suggestion" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                <androidx.appcompat.widget.LinearLayoutCompat android:id="@+id/privacyPolicyLayout" style="@style/SettingItem">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_privacy_policy"/>
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/navigation_privacy_policy" android:layout_weight="1" android:layout_marginStart="@dimen/_12sdp" style="@style/SettingItemTitle"/>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+            </androidx.appcompat.widget.LinearLayoutCompat>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/setting_version_text_color" android:gravity="center" android:layout_gravity="center" android:id="@+id/currentVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="@dimen/_12sdp" android:text="@string/current_version" style="@style/SemiBoldBodyXXMedium"/>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </androidx.core.widget.NestedScrollView>
+    <FrameLayout android:id="@+id/flNative" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

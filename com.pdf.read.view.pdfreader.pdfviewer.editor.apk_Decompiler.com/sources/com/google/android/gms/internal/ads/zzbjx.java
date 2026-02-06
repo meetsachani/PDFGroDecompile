@@ -1,0 +1,9 @@
+package com.google.android.gms.internal.ads;
+
+import java.util.Map;
+
+final class zzbjx implements zzbkf {
+    public final /* bridge */ /* synthetic */ void zza(Object obj, Map map) {
+        ((zzcfg) obj).zzao("1".equals(map.get("custom_close")));
+    }
+}

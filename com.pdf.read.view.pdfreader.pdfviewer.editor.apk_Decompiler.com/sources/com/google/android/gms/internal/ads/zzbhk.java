@@ -1,0 +1,44 @@
+package com.google.android.gms.internal.ads;
+
+import android.content.Context;
+import android.os.RemoteException;
+import androidx.annotation.Nullable;
+import com.google.android.gms.ads.formats.MediaView;
+import com.google.android.gms.ads.internal.util.client.zzo;
+import com.google.android.gms.dynamic.ObjectWrapper;
+
+public final class zzbhk {
+    private final zzbhj zza;
+
+    public zzbhk(zzbhj zzbhj) {
+        Context context;
+        this.zza = zzbhj;
+        try {
+            context = (Context) ObjectWrapper.unwrap(zzbhj.zzh());
+        } catch (RemoteException | NullPointerException e) {
+            zzo.zzh("", e);
+            context = null;
+        }
+        if (context != null) {
+            try {
+                this.zza.zzs(ObjectWrapper.wrap(new MediaView(context)));
+            } catch (RemoteException e2) {
+                zzo.zzh("", e2);
+            }
+        }
+    }
+
+    public final zzbhj zza() {
+        return this.zza;
+    }
+
+    @Nullable
+    public final String zzb() {
+        try {
+            return this.zza.zzi();
+        } catch (RemoteException e) {
+            zzo.zzh("", e);
+            return null;
+        }
+    }
+}

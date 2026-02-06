@@ -1,0 +1,75 @@
+{
+  "status": true,
+  "message": "data found successfully!",
+  "data": [
+    {
+      "_id": "68270f8c18e44a47260958da",
+      "name": "Feedback or issue",
+      "priority": 1,
+      "subCategories": [
+        {
+          "_id": "6827180618e44a4726095906",
+          "name": "Edit PDF",
+          "priority": 1
+        },
+        {
+          "_id": "6827181318e44a4726095917",
+          "name": "Image to PDF",
+          "priority": 2
+        },
+        {
+          "_id": "6827181c18e44a4726095928",
+          "name": "Compress PDF",
+          "priority": 3
+        },
+        {
+          "_id": "6827183318e44a47260959e5",
+          "name": "Lock PDF",
+          "priority": 4
+        },
+        {
+          "_id": "6827183c18e44a47260959f6",
+          "name": "Unlock PDF",
+          "priority": 5
+        },
+        {
+          "_id": "6827184418e44a4726095a07",
+          "name": "Print",
+          "priority": 6
+        }
+      ]
+    },
+    {
+      "_id": "68270fac18e44a47260958de",
+      "name": "Feature Request",
+      "priority": 2,
+      "subCategories": [
+        {
+          "_id": "6827185618e44a4726095a1b",
+          "name": "Eye Protection",
+          "priority": 7
+        },
+        {
+          "_id": "6827185d18e44a4726095a2c",
+          "name": "Text Translation",
+          "priority": 8
+        },
+        {
+          "_id": "6827186918e44a4726095a73",
+          "name": "Scan to PDF",
+          "priority": 9
+        },
+        {
+          "_id": "6827187318e44a4726095a84",
+          "name": "OCR (Image to Text)",
+          "priority": 10
+        },
+        {
+          "_id": "6827187b18e44a4726095a95",
+          "name": "Other",
+          "priority": 11
+        }
+      ]
+    }
+  ]
+}

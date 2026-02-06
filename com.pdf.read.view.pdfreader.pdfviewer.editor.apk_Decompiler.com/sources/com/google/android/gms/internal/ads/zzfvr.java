@@ -1,0 +1,51 @@
+package com.google.android.gms.internal.ads;
+
+import java.io.Serializable;
+import java.util.List;
+
+final class zzfvr implements Serializable, zzfvq {
+    private final List zza;
+
+    public /* synthetic */ zzfvr(List list, zzfvs zzfvs) {
+        this.zza = list;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj instanceof zzfvr) {
+            return this.zza.equals(((zzfvr) obj).zza);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.zza.hashCode() + 306654252;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Predicates.and(");
+        boolean z = true;
+        for (Object next : this.zza) {
+            if (!z) {
+                sb.append(',');
+            }
+            sb.append(next);
+            z = false;
+        }
+        sb.append(')');
+        return sb.toString();
+    }
+
+    public final boolean zza(Object obj) {
+        int i = 0;
+        while (true) {
+            List list = this.zza;
+            if (i >= list.size()) {
+                return true;
+            }
+            if (!((zzfvq) list.get(i)).zza(obj)) {
+                return false;
+            }
+            i++;
+        }
+    }
+}

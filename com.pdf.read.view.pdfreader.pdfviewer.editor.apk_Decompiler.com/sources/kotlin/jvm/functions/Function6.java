@@ -1,0 +1,7 @@
+package kotlin.jvm.functions;
+
+import oOOO0O0O.oO0oO00o.C8217R7N8DF4OVS;
+
+public interface Function6<P1, P2, P3, P4, P5, P6, R> extends C8217R7N8DF4OVS {
+    R invoke(P1 p1, P2 p2, P3 p3, P4 p4, P5 p5, P6 p6);
+}

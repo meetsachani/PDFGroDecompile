@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_65sdp" android:layout_marginHorizontal="4dp">
+    <FrameLayout android:id="@+id/badgeContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="8dp" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <TextView android:textColor="@color/white" android:gravity="center" android:id="@+id/numberBadge" android:background="@drawable/badge_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" android:paddingHorizontal="@dimen/_5sdp" android:paddingVertical="@dimen/_2sdp" style="@style/BoldBodySmall"/>
+    </FrameLayout>
+    <androidx.cardview.widget.CardView android:id="@+id/cardView" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginTop="@dimen/_5sdp" android:layout_marginBottom="@dimen/_3sdp" android:layout_marginStart="@dimen/_6sdp" app:cardCornerRadius="7dp" app:cardElevation="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="@+id/badgeContainer" app:layout_constraintTop_toTopOf="@+id/badgeContainer">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/cardContainer" android:background="@drawable/card_background_selector" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@+id/itemImage" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:src="@drawable/image_placeholder" android:scaleType="fitXY" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:shapeAppearance="@style/rounded_8"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

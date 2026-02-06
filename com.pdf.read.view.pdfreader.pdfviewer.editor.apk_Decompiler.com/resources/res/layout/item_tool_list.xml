@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center_vertical" android:id="@+id/charge_history" android:background="?android:attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingEnd="20dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <ImageView android:id="@+id/imgTool" android:layout_width="50dp" android:layout_height="50dp" android:src="@drawable/icon_tools_your_pdf" android:layout_marginEnd="18dp"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:layout_weight="1">
+            <TextView android:textSize="14sp" android:textColor="@color/colorPrimaryText" android:ellipsize="end" android:id="@+id/tvTool" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="fsdf" android:maxLines="1" android:fontFamily="@font/lato_medium"/>
+            <TextView android:textSize="12sp" android:textColor="@color/colorNormalText" android:ellipsize="end" android:id="@+id/tvToolDes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="safdsdf" android:maxLines="2" android:fontFamily="@font/lato_regular"/>
+        </LinearLayout>
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow_right"/>
+    </LinearLayout>
+    <View android:background="@color/line_bg" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="74dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toBottomOf="@+id/charge_history"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

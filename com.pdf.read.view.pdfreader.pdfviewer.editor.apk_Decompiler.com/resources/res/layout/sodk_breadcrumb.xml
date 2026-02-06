@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/_10sdp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageView android:id="@+id/storage_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/_35sdp" android:src="@drawable/ic_storage" android:contentDescription="@string/sodk_editor_go_up" android:paddingHorizontal="@dimen/_5sdp"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/names_bar" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+</merge>

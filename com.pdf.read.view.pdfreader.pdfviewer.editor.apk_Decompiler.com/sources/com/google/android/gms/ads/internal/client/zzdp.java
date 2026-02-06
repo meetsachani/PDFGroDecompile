@@ -1,0 +1,30 @@
+package com.google.android.gms.ads.internal.client;
+
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import android.os.RemoteException;
+import com.google.android.gms.internal.ads.zzayu;
+
+public abstract class zzdp extends zzayu implements zzdq {
+    public zzdp() {
+        super("com.google.android.gms.ads.internal.client.IOnAdMetadataChangedListener");
+    }
+
+    public static zzdq zzb(IBinder iBinder) {
+        if (iBinder == null) {
+            return null;
+        }
+        IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.ads.internal.client.IOnAdMetadataChangedListener");
+        return queryLocalInterface instanceof zzdq ? (zzdq) queryLocalInterface : new zzdo(iBinder);
+    }
+
+    public final boolean zzde(int i, Parcel parcel, Parcel parcel2, int i2) throws RemoteException {
+        if (i != 1) {
+            return false;
+        }
+        zze();
+        parcel2.writeNoException();
+        return true;
+    }
+}

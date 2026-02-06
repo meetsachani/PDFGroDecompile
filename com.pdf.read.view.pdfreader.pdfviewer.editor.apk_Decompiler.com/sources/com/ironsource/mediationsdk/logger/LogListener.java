@@ -1,0 +1,9 @@
+package com.ironsource.mediationsdk.logger;
+
+import com.ironsource.mediationsdk.logger.IronSourceLogger;
+
+@Deprecated
+public interface LogListener {
+    @Deprecated
+    void onLog(IronSourceLogger.IronSourceTag ironSourceTag, String str, int i);
+}

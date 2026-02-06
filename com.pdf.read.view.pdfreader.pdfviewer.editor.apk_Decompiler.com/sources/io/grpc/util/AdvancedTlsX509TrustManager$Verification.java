@@ -1,0 +1,7 @@
+package io.grpc.util;
+
+public enum AdvancedTlsX509TrustManager$Verification {
+    CERTIFICATE_AND_HOST_NAME_VERIFICATION,
+    CERTIFICATE_ONLY_VERIFICATION,
+    INSECURELY_SKIP_ALL_VERIFICATION
+}

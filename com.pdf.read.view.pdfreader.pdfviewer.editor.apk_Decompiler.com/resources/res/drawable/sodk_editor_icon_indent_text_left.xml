@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="24dp" android:width="25dp" android:viewportWidth="25" android:viewportHeight="24">
+    <path android:fillColor="#00000000" android:pathData="M21.417,10H11.417" android:strokeColor="@color/app_text_color" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#00000000" android:pathData="M21.417,14H11.417" android:strokeColor="@color/app_text_color" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#00000000" android:pathData="M21.417,6H3.417" android:strokeColor="@color/app_text_color" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#00000000" android:pathData="M21.417,18H3.417" android:strokeColor="@color/app_text_color" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="@color/app_text_color" android:pathData="M2.937,11.446C2.51,11.692 2.51,12.308 2.937,12.554L7.017,14.91C7.443,15.156 7.977,14.848 7.977,14.356L7.977,9.644C7.977,9.152 7.443,8.844 7.017,9.09L2.937,11.446Z"/>
+</vector>

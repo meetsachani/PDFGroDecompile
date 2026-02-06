@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/notification_pdf_download" android:background="@drawable/new_notification_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/_3sdp">
+    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="@dimen/_8sdp" android:layout_marginVertical="2sp">
+        <TextView android:textStyle="bold" android:textColor="@color/on_board_text_color" android:id="@+id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Demo.PDF" android:singleLine="true" android:layout_marginVertical="@dimen/_2sdp" style="@style/BodyMediumSemiBold"/>
+        <TextView android:textColor="@color/notification_subtitle_color" android:id="@+id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/notisubtext" android:singleLine="true" android:layout_marginVertical="@dimen/_2sdp" style="@style/BodySmallMedium"/>
+    </LinearLayout>
+    <TextView android:textColor="@color/onlyWhite" android:background="@drawable/bg_btn_main" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Open" android:layout_marginEnd="@dimen/_7sdp" android:paddingHorizontal="@dimen/_19sdp" android:paddingVertical="@dimen/_5sdp"/>
+</LinearLayout>

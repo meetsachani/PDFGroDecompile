@@ -1,0 +1,34 @@
+📘 Welcome to PDF Reader
+
+Your all-in-one PDF reader, editor, and manager — made to keep things fast, light, and easy.
+Whether you want to read, highlight, sign, or manage PDFs, we’ve got you covered.
+No internet needed. Just open, view, and enjoy your documents.
+
+⚠️ We don’t have access to your files yet.
+But here’s what you can try right now 👇
+
+✨ Key Features:
+
+✔ Smooth page scrolling (Vertical/Horizontal)
+✔ Dark Mode for comfortable reading at night
+✔ Zoom in/out for clear, sharp text
+✔ Full-screen reading mode for an immersive experience
+✔ Bookmark your favorite pages for quick access
+✔ Highlight, underline, and strikethrough text
+✔ Fill and save PDF forms
+✔ Add e-signatures to documents
+✔ Annotate pages with drawings or text
+✔ Manage your PDFs by renaming, splitting, merging, and deleting
+✔ Convert PDFs to/from other formats (Word, Excel, JPG, PNG)
+✔ Share documents easily via email or social media
+✔ Lightweight app (only 12MB)
+✔ Fast file search and organization
+
+🔐 Why allow file access?
+- Auto-detect all PDFs on your device
+- Open and manage your own files
+- Save reading progress
+- Rename, share, or delete files easily
+
+You can enable permission anytime from your device settings.
+Thanks for exploring PDF Reader🚀

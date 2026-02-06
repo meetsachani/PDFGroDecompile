@@ -1,0 +1,20 @@
+package io.ktor.client.plugins.cache;
+
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+import oOOO0O0O.oO0O0O.C7702OooO0oo;
+import oOOO0O0O.oO0oOO0O.C8255OooO0o0;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+final /* synthetic */ class HttpCache$findResponse$lookup$1 extends FunctionReferenceImpl implements Function1<String, String> {
+    public HttpCache$findResponse$lookup$1(Object obj) {
+        super(1, obj, C7702OooO0oo.class, "get", "get(Ljava/lang/String;)Ljava/lang/String;", 0);
+    }
+
+    @Nullable
+    public final String invoke(@NotNull String str) {
+        C8255OooO0o0.OooOOO0(str, "p0");
+        return ((C7702OooO0oo) this.receiver).SJowARcXwM(str);
+    }
+}

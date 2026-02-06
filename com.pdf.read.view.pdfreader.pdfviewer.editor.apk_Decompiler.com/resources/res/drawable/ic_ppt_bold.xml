@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="44dp" android:width="44dp" android:viewportWidth="44" android:viewportHeight="44">
+    <path android:fillColor="#ff6800" android:pathData="M37.84,12.366L37.84,37.14C37.84,39.167 36.223,40.81 34.229,40.81L10.761,40.81C8.767,40.81 7.15,39.167 7.15,37.14L7.15,6.86C7.15,4.833 8.767,3.19 10.761,3.19L28.814,3.19" android:strokeColor="#00000000" android:strokeWidth="1" android:fillType="1"/>
+    <group>
+        <clip-path android:pathData="M37.84,12.366L37.84,37.14C37.84,39.167 36.223,40.81 34.229,40.81L10.761,40.81C8.767,40.81 7.15,39.167 7.15,37.14L7.15,6.86C7.15,4.833 8.767,3.19 10.761,3.19L28.814,3.19"/>
+        <path android:fillColor="#ffffff" android:pathData="M16.721,24.121L18.488,24.121C18.789,24.121 19.033,24.365 19.033,24.666L19.033,31.235C19.033,31.535 18.789,31.779 18.488,31.779L16.721,31.779C16.42,31.779 16.176,31.535 16.176,31.235L16.176,24.666C16.176,24.365 16.42,24.121 16.721,24.121Z" android:strokeColor="#00000000" android:strokeWidth="1" android:fillType="1"/>
+        <path android:fillColor="#00000000" android:pathData="M25.121,17.222C25.969,17.222 26.737,17.566 27.292,18.122C27.848,18.677 28.192,19.445 28.192,20.293C28.192,21.14 27.848,21.908 27.292,22.463C26.737,23.019 25.969,23.363 25.121,23.363L25.121,23.363L17.701,23.363L17.701,17.222Z" android:strokeColor="#ffffff" android:strokeWidth="3.0492" android:fillType="1"/>
+    </group>
+    <group>
+        <clip-path android:pathData="M37.84,12.366L37.84,37.14C37.84,39.167 36.223,40.81 34.229,40.81L10.761,40.81C8.767,40.81 7.15,39.167 7.15,37.14L7.15,6.86C7.15,4.833 8.767,3.19 10.761,3.19L28.814,3.19"/>
+        <path android:fillColor="#ffffff" android:pathData="M28.814,2.758L37.84,2.758L37.84,11.693L30.794,11.693C29.7,11.693 28.814,10.806 28.814,9.713L28.814,2.758L28.814,2.758Z" android:strokeColor="#00000000" android:strokeWidth="1" android:strokeAlpha="0.3" android:fillAlpha="0.3" android:fillType="1"/>
+    </group>
+</vector>

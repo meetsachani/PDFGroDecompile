@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:icon="@drawable/document_home" android:id="@+id/nav_all_files" android:title="All Files"/>
+    <item android:icon="@drawable/recent_home" android:id="@+id/nav_recent" android:title="Recent"/>
+    <item android:icon="@drawable/fav_home" android:id="@+id/nav_favorites" android:title="Favorites"/>
+    <item android:icon="@drawable/tools_home" android:id="@+id/nav_tools" android:title="Tools"/>
+</menu>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="all_app_languages">
+        <item>English_English_en_usa</item>
+        <item>Hindi_हिंदी_hi_india</item>
+        <item>Gujarati_ગુજરાતી_gu_india</item>
+        <item>Marathi_मराठी_mr_india</item>
+        <item>Arabic_العربية_ar_sa</item>
+        <item>Filipino_Filipino_fil_filipino</item>
+        <item>French_Français_fr_france</item>
+        <item>Indonesian_Indonesia_in_indonesia</item>
+        <item>Italian_Italiano_it_Italy</item>
+        <item>Malay_Melayu_ms_malaysia</item>
+        <item>Persian_فارسی_fa_iran</item>
+        <item>Portuguese_Português_pt_brazil</item>
+        <item>Spanish_Español_es_spain</item>
+        <item>Turkish_Türkçe_tr_turkey</item>
+        <item>Japanese_日本語_ja_japan</item>
+        <item>Korean_한국어_ko_korea</item>
+        <item>Malayalam_ಕನ್ನಡ_ml_india</item>
+        <item>Russian_Русский_ru_russia</item>
+        <item>Tamil_தமிழ்_ta_india</item>
+        <item>Urdu_اردو_ur_pakistan</item>
+        <item>German_German_de_germany</item>
+        <item>Polish_Polish_PL_Polish</item>
+        <item>Urdu_Urdu_ur_Pakistan</item>
+        <item>Italian_Italian_It_italy</item>
+        <item>Chinese_Chinese_zh_Chaina</item>
+    </array>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="gdpr_country_codes">
+        <item>at</item>
+        <item>be</item>
+        <item>bg</item>
+        <item>hr</item>
+        <item>cy</item>
+        <item>cz</item>
+        <item>dk</item>
+        <item>ee</item>
+        <item>fi</item>
+        <item>fr</item>
+        <item>de</item>
+        <item>gr</item>
+        <item>hu</item>
+        <item>is</item>
+        <item>ie</item>
+        <item>it</item>
+        <item>lv</item>
+        <item>li</item>
+        <item>lt</item>
+        <item>lu</item>
+        <item>mt</item>
+        <item>nl</item>
+        <item>no</item>
+        <item>pl</item>
+        <item>pt</item>
+        <item>ro</item>
+        <item>sk</item>
+        <item>si</item>
+        <item>es</item>
+        <item>se</item>
+        <item>gb</item>
+    </array>
+    <array name="languages_ae">
+        <item>English_English_en_usa</item>
+        <item>Arabic_العربية_ar_sa</item>
+        <item>Indonesian_Indonesia_in_indonesia</item>
+    </array>
+    <array name="languages_br">
+        <item>Portuguese_Português_pt_brazil</item>
+        <item>Spanish_Español_es_brazil</item>
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_eg">
+        <item>Arabic_العربية_ar_sa</item>
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_fr">
+        <item>French_Français_fr_france</item>
+        <item>English_English_en_usa</item>
+        <item>Arabic_العربية_ar_sa</item>
+    </array>
+    <array name="languages_id">
+        <item>English_English_en_usa</item>
+        <item>Indonesian_Indonesia_in_indonesia</item>
+    </array>
+    <array name="languages_in">
+        <item>English_English_en_usa</item>
+        <item>Hindi_हिंदी_hi_india</item>
+        <item>Gujarati_ગુજરાતી_gu_india</item>
+        <item>Marathi_मराठी_mr_india</item>
+    </array>
+    <array name="languages_it">
+        <item>Italian_Italiano_it_italy</item>
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_ja">
+        <item>English_English_en_usa</item>
+        <item>Japanese_日本語_ja_japan</item>
+    </array>
+    <array name="languages_ke">
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_kw">
+        <item>English_English_en_usa</item>
+        <item>Arabic_العربية_ar_sa</item>
+    </array>
+    <array name="languages_ms">
+        <item>English_English_en_usa</item>
+        <item>Malay_Melayu_ms_malaysia</item>
+        <item>Indonesian_Indonesia_in_indonesia</item>
+    </array>
+    <array name="languages_mx">
+        <item>Spanish_Español_es_spain</item>
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_ng">
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_ph">
+        <item>English_English_en_usa</item>
+        <item>Filipino_Filipino_fil_filipino</item>
+    </array>
+    <array name="languages_pk">
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_sa">
+        <item>English_English_en_usa</item>
+        <item>Arabic_العربية_ar_sa</item>
+        <item>Indonesian_Indonesia_in_indonesia</item>
+    </array>
+    <array name="languages_tr">
+        <item>Turkish_Türkçe_tr_turkey</item>
+        <item>Arabic_العربية_ar_sa</item>
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_tz">
+        <item>English_English_en_usa</item>
+    </array>
+    <array name="languages_us">
+        <item>English_English_en_usa</item>
+        <item>Spanish_Español_es_spain</item>
+        <item>Persian_فارسی_fa_iran</item>
+    </array>
+    <array name="languages_za">
+        <item>English_English_en_usa</item>
+        <item>Portuguese_Português_pt_brazil</item>
+    </array>
+</resources>

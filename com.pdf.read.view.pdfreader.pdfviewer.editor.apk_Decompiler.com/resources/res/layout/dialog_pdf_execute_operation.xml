@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:background="@drawable/bg_pdf_executor_dialog" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_10sdp" android:paddingVertical="@dimen/_16sdp">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/color_app_black" android:gravity="center" android:id="@+id/tvTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:maxLines="2" android:paddingHorizontal="@dimen/_6sdp" app:layout_constraintBottom_toTopOf="@+id/frameLoading" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" style="@style/BoldBodyLarge"/>
+    <FrameLayout android:id="@+id/frameLoading" android:layout_width="wrap_content" android:layout_height="0dp" android:layout_marginTop="@dimen/_20sdp" app:layout_constraintEnd_toEndOf="@+id/tvTitle" app:layout_constraintStart_toStartOf="@+id/tvTitle" app:layout_constraintTop_toBottomOf="@+id/tvTitle">
+        <com.airbnb.lottie.LottieAnimationView android:id="@+id/loaderAnimated" android:visibility="gone" android:layout_width="@dimen/_70sdp" android:layout_height="@dimen/_70sdp"/>
+        <ProgressBar android:layout_gravity="center" android:id="@+id/progress" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_50sdp" android:indeterminateTint="@color/app_color"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

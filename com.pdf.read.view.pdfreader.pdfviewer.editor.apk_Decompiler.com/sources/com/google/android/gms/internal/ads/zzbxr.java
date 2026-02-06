@@ -1,0 +1,17 @@
+package com.google.android.gms.internal.ads;
+
+import android.graphics.Bitmap;
+
+public final /* synthetic */ class zzbxr implements Runnable {
+    public final /* synthetic */ zzbxv zza;
+    public final /* synthetic */ Bitmap zzb;
+
+    public /* synthetic */ zzbxr(zzbxv zzbxv, Bitmap bitmap) {
+        this.zza = zzbxv;
+        this.zzb = bitmap;
+    }
+
+    public final void run() {
+        zzbxv.zzd(this.zza, this.zzb);
+    }
+}

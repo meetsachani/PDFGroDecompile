@@ -1,0 +1,23 @@
+package com.google.android.gms.internal.ads;
+
+final class zzhcn implements zzgzn {
+    static final zzgzn zza = new zzhcn();
+
+    private zzhcn() {
+    }
+
+    public final boolean zza(int i) {
+        switch (i) {
+            case 0:
+            case 1:
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+                return true;
+            default:
+                return false;
+        }
+    }
+}

@@ -1,0 +1,22 @@
+package androidx.compose.material;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Lambda;
+
+final class ExposedDropdownMenuKt$ExposedDropdownMenuBox$2$1 extends Lambda implements Function0<Unit> {
+    final /* synthetic */ boolean $expanded;
+    final /* synthetic */ Function1<Boolean, Unit> $onExpandedChange;
+
+    /* JADX INFO: super call moved to the top of the method (can break code semantics) */
+    public ExposedDropdownMenuKt$ExposedDropdownMenuBox$2$1(Function1<? super Boolean, Unit> function1, boolean z) {
+        super(0);
+        this.$onExpandedChange = function1;
+        this.$expanded = z;
+    }
+
+    public final void invoke() {
+        this.$onExpandedChange.invoke(Boolean.valueOf(!this.$expanded));
+    }
+}

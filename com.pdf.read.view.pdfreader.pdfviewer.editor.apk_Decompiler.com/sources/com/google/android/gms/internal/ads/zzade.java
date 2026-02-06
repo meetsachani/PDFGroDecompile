@@ -1,0 +1,31 @@
+package com.google.android.gms.internal.ads;
+
+import com.mbridge.msdk.playercommon.exoplayer2.C;
+
+public final class zzade {
+    public static final zzade zza = new zzade(-3, C.TIME_UNSET, -1);
+    /* access modifiers changed from: private */
+    public final int zzb;
+    /* access modifiers changed from: private */
+    public final long zzc;
+    /* access modifiers changed from: private */
+    public final long zzd;
+
+    private zzade(int i, long j, long j2) {
+        this.zzb = i;
+        this.zzc = j;
+        this.zzd = j2;
+    }
+
+    public static zzade zzd(long j, long j2) {
+        return new zzade(-1, j, j2);
+    }
+
+    public static zzade zze(long j) {
+        return new zzade(0, C.TIME_UNSET, j);
+    }
+
+    public static zzade zzf(long j, long j2) {
+        return new zzade(-2, j, j2);
+    }
+}

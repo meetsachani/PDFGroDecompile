@@ -1,0 +1,26 @@
+package com.google.android.gms.ads.internal.client;
+
+import android.os.Parcel;
+import android.os.RemoteException;
+import com.google.android.gms.internal.ads.zzayu;
+import com.google.android.gms.internal.ads.zzayv;
+
+public abstract class zzcd extends zzayu implements zzce {
+    public zzcd() {
+        super("com.google.android.gms.ads.internal.client.IAdPreloadCallback");
+    }
+
+    public final boolean zzde(int i, Parcel parcel, Parcel parcel2, int i2) throws RemoteException {
+        if (i == 1) {
+            zzayv.zzd(parcel);
+            zze((zzfv) zzayv.zza(parcel, zzfv.CREATOR));
+        } else if (i != 2) {
+            return false;
+        } else {
+            zzayv.zzd(parcel);
+            zzf((zzfv) zzayv.zza(parcel, zzfv.CREATOR));
+        }
+        parcel2.writeNoException();
+        return true;
+    }
+}

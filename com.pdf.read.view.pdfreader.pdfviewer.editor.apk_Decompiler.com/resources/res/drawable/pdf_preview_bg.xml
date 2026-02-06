@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:insetLeft="-2dp" android:insetRight="-2dp">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/bg_pdf_preview"/>
+        <stroke android:width="2dp" android:color="@color/strock_bg_pdf_preview"/>
+        <padding android:top="@dimen/_1sdp"/>
+    </shape>
+</inset>

@@ -1,0 +1,21 @@
+package io.reactivex.rxjava3.internal.operators.observable;
+
+import java.util.concurrent.TimeUnit;
+import oOOO0O0O.oO0o000O.C8081OooO0Oo;
+import oOOO0O0O.oO0o000O.OooO0o;
+
+final class ObservableSampleTimed$SampleTimedNoLast<T> extends ObservableSampleTimed$SampleTimedObserver<T> {
+    private static final long serialVersionUID = -7139995637533111443L;
+
+    public ObservableSampleTimed$SampleTimedNoLast(C8081OooO0Oo oooO0Oo, long j, TimeUnit timeUnit, OooO0o oooO0o) {
+        super(oooO0Oo, j, timeUnit, oooO0o);
+    }
+
+    public void complete() {
+        this.downstream.onComplete();
+    }
+
+    public void run() {
+        emit();
+    }
+}

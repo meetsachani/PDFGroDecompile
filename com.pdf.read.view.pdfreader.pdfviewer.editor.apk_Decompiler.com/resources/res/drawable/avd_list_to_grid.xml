@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/ic_list_white_24dp">
+    <target android:name="list_dot" android:animation="@drawable/$avd_list_to_grid__0"/>
+    <target android:name="list_line" android:animation="@drawable/$avd_list_to_grid__1"/>
+    <target android:name="grid_1_1" android:animation="@drawable/$avd_list_to_grid__2"/>
+    <target android:name="grid_2_1" android:animation="@drawable/$avd_list_to_grid__3"/>
+    <target android:name="grid_3_3" android:animation="@drawable/$avd_list_to_grid__4"/>
+    <target android:name="grid_4_3" android:animation="@drawable/$avd_list_to_grid__5"/>
+    <target android:name="path_grid_1_4" android:animation="@drawable/$avd_list_to_grid__6"/>
+    <target android:name="path_grid_2_2" android:animation="@drawable/$avd_list_to_grid__7"/>
+    <target android:name="path_grid_3_2" android:animation="@drawable/$avd_list_to_grid__8"/>
+    <target android:name="path_grid_4_4" android:animation="@drawable/$avd_list_to_grid__9"/>
+    <target android:name="path_grid_1_2" android:animation="@drawable/$avd_list_to_grid__10"/>
+    <target android:name="path_grid_2_4" android:animation="@drawable/$avd_list_to_grid__11"/>
+    <target android:name="path_grid_3_4" android:animation="@drawable/$avd_list_to_grid__12"/>
+    <target android:name="path_grid_4_2" android:animation="@drawable/$avd_list_to_grid__13"/>
+    <target android:name="path_grid_1_3" android:animation="@drawable/$avd_list_to_grid__14"/>
+    <target android:name="path_grid_2_3" android:animation="@drawable/$avd_list_to_grid__15"/>
+    <target android:name="path_grid_3_1" android:animation="@drawable/$avd_list_to_grid__16"/>
+    <target android:name="path_grid_4_1" android:animation="@drawable/$avd_list_to_grid__17"/>
+    <target android:name="grid_1_3" android:animation="@drawable/$avd_list_to_grid__18"/>
+    <target android:name="grid_2_3" android:animation="@drawable/$avd_list_to_grid__19"/>
+    <target android:name="grid_3_1" android:animation="@drawable/$avd_list_to_grid__20"/>
+    <target android:name="grid_4_1" android:animation="@drawable/$avd_list_to_grid__21"/>
+</animated-vector>

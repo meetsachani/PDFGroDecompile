@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:gravity="center" android:orientation="horizontal" android:id="@+id/mainRoot" android:background="@drawable/sticky_notification_bg" android:layout_width="match_parent" android:layout_height="48dp">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/snButtonhome" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="4dp">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_margin="5dp" android:src="@drawable/sticky_noti_home"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/snButtonRecent" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="4dp">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_margin="5dp" android:src="@drawable/sticky_noti_recent"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/snButtonFav" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="4dp">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_margin="5dp" android:src="@drawable/sticky_noti_fav"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/snButtonTools" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="4dp">
+        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_margin="5dp" android:src="@drawable/sticky_noti_tool"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:id="@+id/rootHomeBottomMenu" android:background="@color/common_background_color" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <View android:id="@+id/viewDivider" android:background="@color/home_bottom_navigation_divider_bg" android:paddingTop="@dimen/_2sdp" android:layout_width="match_parent" android:layout_height="@dimen/_1sdp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/lldeleteMain" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/_5sdp" android:baselineAligned="false" android:weightSum="2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/viewDivider">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/btmMenudelete" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <FrameLayout android:layout_width="@dimen/_21sdp" android:layout_height="@dimen/_21sdp">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" android:src="@drawable/ic_delete"/>
+            </FrameLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/app_text_color" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2dp" android:text="@string/delete" style="@style/BoldBodyXSmall"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/btmMenushare" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <FrameLayout android:layout_gravity="center" android:layout_width="@dimen/_21sdp" android:layout_height="@dimen/_21sdp">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" android:src="@drawable/ic_share_selection"/>
+            </FrameLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/app_text_color" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2dp" android:text="@string/share" style="@style/BoldBodyXSmall"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/llMenuContent" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/_5sdp" android:baselineAligned="false" android:weightSum="4" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/viewDivider">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/btmMenuAllFiles" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <FrameLayout android:layout_gravity="center" android:layout_width="@dimen/_21sdp" android:layout_height="@dimen/_21sdp">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/icMenuAllFile" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" android:src="@drawable/ic_home"/>
+                <com.airbnb.lottie.LottieAnimationView android:id="@+id/icMenuAllFileAnimated" android:visibility="gone" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" app:lottie_autoPlay="false" app:lottie_loop="false"/>
+            </FrameLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/app_text_color" android:gravity="center" android:id="@+id/txtMenuAllFile" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2dp" android:text="@string/tab_all_files" android:singleLine="true" style="@style/BoldBodyXSmall"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/btmMenuRecent" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <FrameLayout android:layout_width="@dimen/_21sdp" android:layout_height="@dimen/_21sdp">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/icMenuAllRecent" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" android:src="@drawable/ic_recents"/>
+                <com.airbnb.lottie.LottieAnimationView android:id="@+id/icMenuAllRecentAnimated" android:visibility="gone" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" app:lottie_autoPlay="false" app:lottie_loop="false"/>
+            </FrameLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/app_text_color" android:gravity="center" android:id="@+id/txtMenuAllRecent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2dp" android:text="@string/tab_recent" android:singleLine="true" style="@style/BoldBodyXSmall"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/btmMenuFavorites" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <FrameLayout android:layout_width="@dimen/_21sdp" android:layout_height="@dimen/_21sdp">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/icMenuFavorites" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" android:src="@drawable/ic_fav"/>
+                <com.airbnb.lottie.LottieAnimationView android:id="@+id/icMenuFavoritesAnimated" android:visibility="gone" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" app:lottie_autoPlay="false" app:lottie_loop="false"/>
+            </FrameLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/app_text_color" android:gravity="center" android:id="@+id/txtMenuFavorites" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2dp" android:text="@string/tab_fav" android:singleLine="true" style="@style/BoldBodyXSmall"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/btmMenuTools" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+            <FrameLayout android:layout_gravity="center" android:layout_width="@dimen/_21sdp" android:layout_height="@dimen/_21sdp">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@+id/icMenuTools" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" android:src="@drawable/ic_tools"/>
+                <com.airbnb.lottie.LottieAnimationView android:id="@+id/icMenuToolsAnimated" android:visibility="gone" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" app:lottie_autoPlay="false" app:lottie_loop="false"/>
+            </FrameLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/app_text_color" android:gravity="center" android:id="@+id/txtMenuTools" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2dp" android:text="@string/tab_tools" android:singleLine="true" style="@style/BoldBodyXSmall"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

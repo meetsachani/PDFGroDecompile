@@ -1,0 +1,61 @@
+package com.google.android.gms.internal.ads;
+
+public final class zzgtn extends zzgzh implements zzhat {
+    /* access modifiers changed from: private */
+    public static final zzgtn zza;
+    private static volatile zzhba zzb;
+
+    static {
+        zzgtn zzgtn = new zzgtn();
+        zza = zzgtn;
+        zzgzh.zzbZ(zzgtn.class, zzgtn);
+    }
+
+    private zzgtn() {
+    }
+
+    public static zzgtn zzb() {
+        return zza;
+    }
+
+    public static zzgtn zzc(zzgxz zzgxz, zzgyr zzgyr) throws zzgzw {
+        return (zzgtn) zzgzh.zzbr(zza, zzgxz, zzgyr);
+    }
+
+    public final Object zzdd(zzgzg zzgzg, Object obj, Object obj2) {
+        int ordinal = zzgzg.ordinal();
+        if (ordinal == 0) {
+            return (byte) 1;
+        }
+        if (ordinal == 2) {
+            return zzgzh.zzbQ(zza, "\u0000\u0000", (Object[]) null);
+        }
+        if (ordinal == 3) {
+            return new zzgtn();
+        }
+        if (ordinal == 4) {
+            return new zzgtl((zzgtm) null);
+        }
+        if (ordinal == 5) {
+            return zza;
+        }
+        if (ordinal == 6) {
+            zzhba zzhba = zzb;
+            if (zzhba == null) {
+                synchronized (zzgtn.class) {
+                    try {
+                        zzhba = zzb;
+                        if (zzhba == null) {
+                            zzhba = new zzgzc(zza);
+                            zzb = zzhba;
+                        }
+                    } catch (Throwable th) {
+                        throw th;
+                    }
+                }
+            }
+            return zzhba;
+        }
+        throw null;
+    }
+}

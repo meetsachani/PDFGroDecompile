@@ -1,0 +1,252 @@
+package io.reactivex.rxjava3.internal.operators.flowable;
+
+import io.reactivex.rxjava3.exceptions.MissingBackpressureException;
+import io.reactivex.rxjava3.internal.subscriptions.SubscriptionHelper;
+import io.reactivex.rxjava3.processors.HISPj7KHQ7;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.Objects;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicLong;
+import java.util.concurrent.atomic.AtomicReference;
+import oOOO0O0O.o0O000oo.C3595DxDJysLV5r;
+import oOOO0O0O.o0O000oo.C3607eyd3OXAZgV;
+import oOOO0O0O.oO0o0O00.C8096eyd3OXAZgV;
+import oOOO0O0O.oO0o0O00.SJowARcXwM;
+import oOOO0O0O.oO0o0o0.C8138R7N8DF4OVS;
+import oOOO0O0O.oO0o0o0.C8140cWbN6pumKk;
+import oOOO0O0O.oO0oOO0O.C8252OooO0OO;
+import oOOO0O0O.oOOOOOoo.DxDJysLV5r;
+import oOOO0O0O.oOOOOOoo.Wja3o2vx62;
+import oOOO0O0O.oOOOOOoo.eyd3OXAZgV;
+import oOOO0O0O.ooOOoOoo.C9996HISPj7KHQ7;
+
+final class FlowableGroupJoin$GroupJoinSubscription<TLeft, TRight, TLeftEnd, TRightEnd, R> extends AtomicInteger implements DxDJysLV5r, eyd3OXAZgV {
+    static final Integer LEFT_CLOSE = 3;
+    static final Integer LEFT_VALUE = 1;
+    static final Integer RIGHT_CLOSE = 4;
+    static final Integer RIGHT_VALUE = 2;
+    private static final long serialVersionUID = -6071216598687999801L;
+    final AtomicInteger active;
+    volatile boolean cancelled;
+    final C9996HISPj7KHQ7 disposables = new Object();
+    final eyd3OXAZgV downstream;
+    final AtomicReference<Throwable> error = new AtomicReference<>();
+    final SJowARcXwM leftEnd;
+    int leftIndex;
+    final Map<Integer, HISPj7KHQ7> lefts = new LinkedHashMap();
+    final C8140cWbN6pumKk queue = new C8140cWbN6pumKk(oOOO0O0O.oO0o000O.DxDJysLV5r.o0000OO0);
+    final AtomicLong requested = new AtomicLong();
+    final C8096eyd3OXAZgV resultSelector;
+    final SJowARcXwM rightEnd;
+    int rightIndex;
+    final Map<Integer, TRight> rights = new LinkedHashMap();
+
+    /* JADX WARNING: type inference failed for: r2v2, types: [java.lang.Object, oOOO0O0O.ooOOoOoo.HISPj7KHQ7] */
+    public FlowableGroupJoin$GroupJoinSubscription(eyd3OXAZgV eyd3oxazgv, SJowARcXwM sJowARcXwM, SJowARcXwM sJowARcXwM2, C8096eyd3OXAZgV eyd3oxazgv2) {
+        this.downstream = eyd3oxazgv;
+        this.leftEnd = sJowARcXwM;
+        this.rightEnd = sJowARcXwM2;
+        this.resultSelector = eyd3oxazgv2;
+        this.active = new AtomicInteger(2);
+    }
+
+    public void cancel() {
+        if (!this.cancelled) {
+            this.cancelled = true;
+            cancelAll();
+            if (getAndIncrement() == 0) {
+                this.queue.clear();
+            }
+        }
+    }
+
+    public void cancelAll() {
+        this.disposables.dispose();
+    }
+
+    public void drain() {
+        if (getAndIncrement() == 0) {
+            C8140cWbN6pumKk cwbn6pumkk = this.queue;
+            eyd3OXAZgV eyd3oxazgv = this.downstream;
+            int i = 1;
+            while (!this.cancelled) {
+                if (this.error.get() != null) {
+                    cwbn6pumkk.clear();
+                    cancelAll();
+                    errorAll(eyd3oxazgv);
+                    return;
+                }
+                boolean z = this.active.get() == 0;
+                Integer num = (Integer) cwbn6pumkk.poll();
+                boolean z2 = num == null;
+                if (z && z2) {
+                    for (HISPj7KHQ7 onComplete : this.lefts.values()) {
+                        onComplete.onComplete();
+                    }
+                    this.lefts.clear();
+                    this.rights.clear();
+                    this.disposables.dispose();
+                    eyd3oxazgv.onComplete();
+                    return;
+                } else if (z2) {
+                    i = addAndGet(-i);
+                    if (i == 0) {
+                        return;
+                    }
+                } else {
+                    Object poll = cwbn6pumkk.poll();
+                    if (num == LEFT_VALUE) {
+                        HISPj7KHQ7 hISPj7KHQ7 = new HISPj7KHQ7(oOOO0O0O.oO0o000O.DxDJysLV5r.o0000OO0, (Runnable) null);
+                        int i2 = this.leftIndex;
+                        this.leftIndex = i2 + 1;
+                        this.lefts.put(Integer.valueOf(i2), hISPj7KHQ7);
+                        try {
+                            Object apply = this.leftEnd.apply(poll);
+                            Objects.requireNonNull(apply, "The leftEnd returned a null Publisher");
+                            Wja3o2vx62 wja3o2vx62 = (Wja3o2vx62) apply;
+                            FlowableGroupJoin$LeftRightEndSubscriber flowableGroupJoin$LeftRightEndSubscriber = new FlowableGroupJoin$LeftRightEndSubscriber(this, true, i2);
+                            this.disposables.HISPj7KHQ7(flowableGroupJoin$LeftRightEndSubscriber);
+                            wja3o2vx62.subscribe(flowableGroupJoin$LeftRightEndSubscriber);
+                            if (this.error.get() != null) {
+                                cwbn6pumkk.clear();
+                                cancelAll();
+                                errorAll(eyd3oxazgv);
+                                return;
+                            }
+                            try {
+                                Object apply2 = this.resultSelector.apply(poll, hISPj7KHQ7);
+                                Objects.requireNonNull(apply2, "The resultSelector returned a null value");
+                                if (this.requested.get() != 0) {
+                                    eyd3oxazgv.onNext(apply2);
+                                    C3595DxDJysLV5r.Oooo0o(this.requested, 1);
+                                    for (TRight onNext : this.rights.values()) {
+                                        hISPj7KHQ7.onNext(onNext);
+                                    }
+                                } else {
+                                    fail(new MissingBackpressureException("Could not emit value due to lack of requests"), eyd3oxazgv, cwbn6pumkk);
+                                    return;
+                                }
+                            } catch (Throwable th) {
+                                fail(th, eyd3oxazgv, cwbn6pumkk);
+                                return;
+                            }
+                        } catch (Throwable th2) {
+                            fail(th2, eyd3oxazgv, cwbn6pumkk);
+                            return;
+                        }
+                    } else if (num == RIGHT_VALUE) {
+                        int i3 = this.rightIndex;
+                        this.rightIndex = i3 + 1;
+                        this.rights.put(Integer.valueOf(i3), poll);
+                        try {
+                            Object apply3 = this.rightEnd.apply(poll);
+                            Objects.requireNonNull(apply3, "The rightEnd returned a null Publisher");
+                            Wja3o2vx62 wja3o2vx622 = (Wja3o2vx62) apply3;
+                            FlowableGroupJoin$LeftRightEndSubscriber flowableGroupJoin$LeftRightEndSubscriber2 = new FlowableGroupJoin$LeftRightEndSubscriber(this, false, i3);
+                            this.disposables.HISPj7KHQ7(flowableGroupJoin$LeftRightEndSubscriber2);
+                            wja3o2vx622.subscribe(flowableGroupJoin$LeftRightEndSubscriber2);
+                            if (this.error.get() != null) {
+                                cwbn6pumkk.clear();
+                                cancelAll();
+                                errorAll(eyd3oxazgv);
+                                return;
+                            }
+                            for (HISPj7KHQ7 onNext2 : this.lefts.values()) {
+                                onNext2.onNext(poll);
+                            }
+                        } catch (Throwable th3) {
+                            fail(th3, eyd3oxazgv, cwbn6pumkk);
+                            return;
+                        }
+                    } else if (num == LEFT_CLOSE) {
+                        FlowableGroupJoin$LeftRightEndSubscriber flowableGroupJoin$LeftRightEndSubscriber3 = (FlowableGroupJoin$LeftRightEndSubscriber) poll;
+                        HISPj7KHQ7 remove = this.lefts.remove(Integer.valueOf(flowableGroupJoin$LeftRightEndSubscriber3.index));
+                        this.disposables.eyd3OXAZgV(flowableGroupJoin$LeftRightEndSubscriber3);
+                        if (remove != null) {
+                            remove.onComplete();
+                        }
+                    } else {
+                        FlowableGroupJoin$LeftRightEndSubscriber flowableGroupJoin$LeftRightEndSubscriber4 = (FlowableGroupJoin$LeftRightEndSubscriber) poll;
+                        this.rights.remove(Integer.valueOf(flowableGroupJoin$LeftRightEndSubscriber4.index));
+                        this.disposables.eyd3OXAZgV(flowableGroupJoin$LeftRightEndSubscriber4);
+                    }
+                }
+            }
+            cwbn6pumkk.clear();
+        }
+    }
+
+    public void errorAll(eyd3OXAZgV eyd3oxazgv) {
+        Throwable eyd3OXAZgV = io.reactivex.rxjava3.internal.util.HISPj7KHQ7.eyd3OXAZgV(this.error);
+        for (HISPj7KHQ7 onError : this.lefts.values()) {
+            onError.onError(eyd3OXAZgV);
+        }
+        this.lefts.clear();
+        this.rights.clear();
+        eyd3oxazgv.onError(eyd3OXAZgV);
+    }
+
+    public void fail(Throwable th, eyd3OXAZgV eyd3oxazgv, C8138R7N8DF4OVS r7n8df4ovs) {
+        C3607eyd3OXAZgV.Oooo0OO(th);
+        io.reactivex.rxjava3.internal.util.HISPj7KHQ7.HISPj7KHQ7(this.error, th);
+        r7n8df4ovs.clear();
+        cancelAll();
+        errorAll(eyd3oxazgv);
+    }
+
+    public void innerClose(boolean z, FlowableGroupJoin$LeftRightEndSubscriber flowableGroupJoin$LeftRightEndSubscriber) {
+        synchronized (this) {
+            try {
+                this.queue.HISPj7KHQ7(z ? LEFT_CLOSE : RIGHT_CLOSE, flowableGroupJoin$LeftRightEndSubscriber);
+            } catch (Throwable th) {
+                while (true) {
+                    throw th;
+                }
+            }
+        }
+        drain();
+    }
+
+    public void innerCloseError(Throwable th) {
+        if (io.reactivex.rxjava3.internal.util.HISPj7KHQ7.HISPj7KHQ7(this.error, th)) {
+            drain();
+        } else {
+            C8252OooO0OO.OooOo00(th);
+        }
+    }
+
+    public void innerComplete(FlowableGroupJoin$LeftRightSubscriber flowableGroupJoin$LeftRightSubscriber) {
+        this.disposables.Wja3o2vx62(flowableGroupJoin$LeftRightSubscriber);
+        this.active.decrementAndGet();
+        drain();
+    }
+
+    public void innerError(Throwable th) {
+        if (io.reactivex.rxjava3.internal.util.HISPj7KHQ7.HISPj7KHQ7(this.error, th)) {
+            this.active.decrementAndGet();
+            drain();
+            return;
+        }
+        C8252OooO0OO.OooOo00(th);
+    }
+
+    public void innerValue(boolean z, Object obj) {
+        synchronized (this) {
+            try {
+                this.queue.HISPj7KHQ7(z ? LEFT_VALUE : RIGHT_VALUE, obj);
+            } catch (Throwable th) {
+                while (true) {
+                    throw th;
+                }
+            }
+        }
+        drain();
+    }
+
+    public void request(long j) {
+        if (SubscriptionHelper.validate(j)) {
+            C3595DxDJysLV5r.OooO0OO(this.requested, j);
+        }
+    }
+}

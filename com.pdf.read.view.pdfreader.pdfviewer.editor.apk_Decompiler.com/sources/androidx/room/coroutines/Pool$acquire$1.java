@@ -1,0 +1,24 @@
+package androidx.room.coroutines;
+
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import oOOO0O0O.o00OoOOO.C2505cWbN6pumKk;
+import oOOO0O0O.oO0oO0Oo.C8241eyd3OXAZgV;
+import oOOO0O0O.oOo00OoO.C9872eyd3OXAZgV;
+
+@C8241eyd3OXAZgV(c = "androidx.room.coroutines.Pool", f = "ConnectionPoolImpl.kt", l = {212}, m = "acquire")
+final class Pool$acquire$1 extends ContinuationImpl {
+    Object L$0;
+    int label;
+    /* synthetic */ Object result;
+    final /* synthetic */ C2505cWbN6pumKk this$0;
+
+    public Pool$acquire$1(C2505cWbN6pumKk cwbn6pumkk, C9872eyd3OXAZgV<? super Pool$acquire$1> eyd3oxazgv) {
+        super(eyd3oxazgv);
+    }
+
+    public final Object invokeSuspend(Object obj) {
+        this.result = obj;
+        this.label |= Integer.MIN_VALUE;
+        return this.this$0.HISPj7KHQ7(this);
+    }
+}
